@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.noop"
+type="PackedDataContainer"
+uid="uid://6igosu3kooiw"
+path="res://.godot/imported/Collect_Up.aseprite-acc3208d30cc6d97659c6daeadbfe86d.res"
+
+[deps]
+
+source_file="res://Resources/Personaje/Animations/Collect_Base/Collect_Up.aseprite"
+dest_files=["res://.godot/imported/Collect_Up.aseprite-acc3208d30cc6d97659c6daeadbfe86d.res"]
+
+[params]
+

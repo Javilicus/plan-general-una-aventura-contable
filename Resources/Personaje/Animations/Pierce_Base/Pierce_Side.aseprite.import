@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.noop"
+type="PackedDataContainer"
+uid="uid://c6q3phptontjy"
+path="res://.godot/imported/Pierce_Side.aseprite-5068bb4cdcd8073bce9fdfaf240d5616.res"
+
+[deps]
+
+source_file="res://Resources/Personaje/Animations/Pierce_Base/Pierce_Side.aseprite"
+dest_files=["res://.godot/imported/Pierce_Side.aseprite-5068bb4cdcd8073bce9fdfaf240d5616.res"]
+
+[params]
+

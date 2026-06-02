@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.noop"
+type="PackedDataContainer"
+uid="uid://dttlyrmf54gyf"
+path="res://.godot/imported/Run_Side.aseprite-dbde0c1f2c4e74349d7380883f6ae337.res"
+
+[deps]
+
+source_file="res://Resources/Personaje/Animations/Run_Base/Run_Side.aseprite"
+dest_files=["res://.godot/imported/Run_Side.aseprite-dbde0c1f2c4e74349d7380883f6ae337.res"]
+
+[params]
+

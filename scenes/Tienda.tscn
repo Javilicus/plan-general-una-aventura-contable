@@ -1,0 +1,67 @@
+[gd_scene format=4 uid="uid://b3yg2g7758bdy"]
+
+[ext_resource type="Script" uid="uid://4y7jcpl13qoo" path="res://scripts/DoorTrigger.gd" id="1"]
+[ext_resource type="Script" uid="uid://bor4oqpcwsvgk" path="res://scripts/AreaShopCollision.gd" id="2"]
+
+[sub_resource type="TileSet" id="TileSet_rp2we"]
+tile_size = Vector2i(48, 48)
+physics_layer_0/collision_layer = 1
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bb6jm"]
+size = Vector2(142.18181, 93.69696)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_n3j1f"]
+size = Vector2(236.36366, 142.42432)
+
+[node name="Tienda" type="Node2D" unique_id=2039751980]
+
+[node name="TimeMapLayer" type="Node2D" parent="." unique_id=29683816]
+
+[node name="Suelo" type="TileMapLayer" parent="TimeMapLayer" unique_id=604562644]
+tile_map_data = PackedByteArray()
+tile_set = SubResource("TileSet_rp2we")
+
+[node name="Paredes" type="TileMapLayer" parent="TimeMapLayer" unique_id=367182499]
+z_index = 1
+tile_set = SubResource("TileSet_rp2we")
+
+[node name="Mobiliario" type="TileMapLayer" parent="TimeMapLayer" unique_id=1650133135]
+z_index = 2
+tile_set = SubResource("TileSet_rp2we")
+
+[node name="Objetos" type="TileMapLayer" parent="TimeMapLayer" unique_id=495850467]
+z_index = 3
+tile_set = SubResource("TileSet_rp2we")
+
+[node name="PlayerSpawn" type="Marker2D" parent="." unique_id=611816684]
+position = Vector2(144, 480)
+
+[node name="PuertaSalida" type="Area2D" parent="." unique_id=333897598]
+script = ExtResource("1")
+target_scene = "res://scenes/Main.tscn"
+spawn_point = "PlayerSpawnExit"
+prompt_text = "Salir de la tienda"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PuertaSalida" unique_id=71554353]
+position = Vector2(145.45453, 557.57574)
+scale = Vector2(0.99999994, 0.99999994)
+shape = SubResource("RectangleShape2D_bb6jm")
+
+[node name="InteractLabel" type="Label" parent="PuertaSalida" unique_id=1290348067]
+visible = false
+offset_bottom = -24.0
+text = "Pulsa [Espacio] Salir"
+
+[node name="AreaShop" type="Area2D" parent="." unique_id=1717630986]
+script = ExtResource("2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AreaShop" unique_id=1699979007]
+position = Vector2(169.69696, 313.63632)
+scale = Vector2(0.9999999, 0.9999999)
+shape = SubResource("RectangleShape2D_n3j1f")
+
+[node name="InteractLabel" type="Label" parent="AreaShop" unique_id=2075861977]
+visible = false
+offset_bottom = -32.0
+text = "Pulsa [Espacio] Tienda"
+

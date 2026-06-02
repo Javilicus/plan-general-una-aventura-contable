@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.noop"
+type="PackedDataContainer"
+uid="uid://xdx0dh7j0c3"
+path="res://.godot/imported/Walk_Down.aseprite-00c755d62cc0f63bca7f0b43b7b565d1.res"
+
+[deps]
+
+source_file="res://Resources/Personaje/Animations/Walk_Base/Walk_Down.aseprite"
+dest_files=["res://.godot/imported/Walk_Down.aseprite-00c755d62cc0f63bca7f0b43b7b565d1.res"]
+
+[params]
+

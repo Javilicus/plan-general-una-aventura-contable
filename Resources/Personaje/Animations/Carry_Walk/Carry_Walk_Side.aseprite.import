@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.noop"
+type="PackedDataContainer"
+uid="uid://8m0hcntftjl7"
+path="res://.godot/imported/Carry_Walk_Side.aseprite-c4e39f1e5939b7921c9ce60f3cd31763.res"
+
+[deps]
+
+source_file="res://Resources/Personaje/Animations/Carry_Walk/Carry_Walk_Side.aseprite"
+dest_files=["res://.godot/imported/Carry_Walk_Side.aseprite-c4e39f1e5939b7921c9ce60f3cd31763.res"]
+
+[params]
+

@@ -1,0 +1,150 @@
+[gd_scene type="Control" format=3]
+
+[ext_resource type="Script" path="res://scripts/MesaInvestigacion.gd" id="1"]
+
+[node name="MesaInvestigacion" type="Control"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+script = ExtResource("1")
+
+[node name="Background" type="ColorRect" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0, 0, 0, 0.65)
+mouse_filter = 1
+
+[node name="Panel" type="Panel" parent="."]
+anchors_preset = 8
+anchor_left = 0.05
+anchor_top = 0.05
+anchor_right = 0.95
+anchor_bottom = 0.9
+
+[node name="TitleLabel" type="Label" parent="Panel"]
+anchors_preset = 6
+anchor_left = 0.05
+anchor_top = 0.0
+anchor_right = 0.95
+anchor_bottom = 0.0
+offset_top = 12
+offset_bottom = 48
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 20
+mouse_filter = 2
+text = "MESA DE INVESTIGACIÓN"
+
+[node name="FilterContainer" type="HBoxContainer" parent="Panel"]
+anchors_preset = 6
+anchor_left = 0.05
+anchor_top = 0.0
+anchor_right = 0.95
+anchor_bottom = 0.0
+offset_top = 52
+offset_bottom = 96
+alignment = 1
+
+[node name="Btn_Todas" type="TextureButton" parent="Panel/FilterContainer"]
+custom_minimum_size = Vector2(100, 36)
+
+[node name="Lbl_Todas" type="Label" parent="Panel/FilterContainer/Btn_Todas"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+horizontal_alignment = 1
+vertical_alignment = 1
+text = "Todas"
+theme_override_font_sizes/font_size = 15
+mouse_filter = 2
+
+[node name="Btn_Documentos" type="TextureButton" parent="Panel/FilterContainer"]
+custom_minimum_size = Vector2(120, 36)
+
+[node name="Lbl_Documentos" type="Label" parent="Panel/FilterContainer/Btn_Documentos"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+horizontal_alignment = 1
+vertical_alignment = 1
+text = "Documentos"
+theme_override_font_sizes/font_size = 15
+mouse_filter = 2
+
+[node name="Btn_Testigos" type="TextureButton" parent="Panel/FilterContainer"]
+custom_minimum_size = Vector2(100, 36)
+
+[node name="Lbl_Testigos" type="Label" parent="Panel/FilterContainer/Btn_Testigos"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+horizontal_alignment = 1
+vertical_alignment = 1
+text = "Testigos"
+theme_override_font_sizes/font_size = 15
+mouse_filter = 2
+
+[node name="Btn_Digitales" type="TextureButton" parent="Panel/FilterContainer"]
+custom_minimum_size = Vector2(100, 36)
+
+[node name="Lbl_Digitales" type="Label" parent="Panel/FilterContainer/Btn_Digitales"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+horizontal_alignment = 1
+vertical_alignment = 1
+text = "Digitales"
+theme_override_font_sizes/font_size = 15
+mouse_filter = 2
+
+[node name="ScrollContainer" type="ScrollContainer" parent="Panel"]
+anchors_preset = 12
+anchor_left = 0.05
+anchor_top = 0.0
+anchor_right = 0.95
+anchor_bottom = 1.0
+offset_top = 104
+offset_bottom = -52
+
+[node name="ClueList" type="VBoxContainer" parent="Panel/ScrollContainer"]
+
+[node name="CounterLabel" type="Label" parent="Panel"]
+anchors_preset = 6
+anchor_left = 0.05
+anchor_top = 1.0
+anchor_right = 0.95
+anchor_bottom = 1.0
+offset_top = -44
+offset_bottom = -8
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 16
+mouse_filter = 2
+text = "Pistas: 0/12"
+
+[node name="CloseBtn" type="TextureButton" parent="."]
+anchors_preset = 0
+anchor_left = 0.0
+anchor_top = 1.0
+offset_left = 540
+offset_top = -48
+offset_right = 630
+offset_bottom = -8
+custom_minimum_size = Vector2(90, 40)
+
+[node name="Lbl_Cerrar" type="Label" parent="CloseBtn"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+horizontal_alignment = 1
+vertical_alignment = 1
+text = "Cerrar"
+theme_override_font_sizes/font_size = 16
+mouse_filter = 2
+
+[connection signal="pressed" from="Panel/FilterContainer/Btn_Todas" to="." method="_on_filter_todas"]
+[connection signal="pressed" from="Panel/FilterContainer/Btn_Documentos" to="." method="_on_filter_documentos"]
+[connection signal="pressed" from="Panel/FilterContainer/Btn_Testigos" to="." method="_on_filter_testigos"]
+[connection signal="pressed" from="Panel/FilterContainer/Btn_Digitales" to="." method="_on_filter_digitales"]
+[connection signal="pressed" from="CloseBtn" to="." method="_on_close_pressed"]
+[connection signal="gui_input" from="Background" to="." method="_on_bg_input"]

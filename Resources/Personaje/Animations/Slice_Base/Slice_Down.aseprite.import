@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.noop"
+type="PackedDataContainer"
+uid="uid://nwsfvsx55hib"
+path="res://.godot/imported/Slice_Down.aseprite-9bbadefd78e4fcb6f5230513211ded8d.res"
+
+[deps]
+
+source_file="res://Resources/Personaje/Animations/Slice_Base/Slice_Down.aseprite"
+dest_files=["res://.godot/imported/Slice_Down.aseprite-9bbadefd78e4fcb6f5230513211ded8d.res"]
+
+[params]
+

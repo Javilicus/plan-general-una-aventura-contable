@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.noop"
+type="PackedDataContainer"
+uid="uid://bs4f0pw4hqi1x"
+path="res://.godot/imported/Walk_Side.aseprite-0856465936dee1bd76a979bbe13a9f54.res"
+
+[deps]
+
+source_file="res://Resources/Personaje/Animations/Walk_Base/Walk_Side.aseprite"
+dest_files=["res://.godot/imported/Walk_Side.aseprite-0856465936dee1bd76a979bbe13a9f54.res"]
+
+[params]
+

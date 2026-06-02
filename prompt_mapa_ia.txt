@@ -1,0 +1,32 @@
+Crea un plano guía en vista 2D cenital (top-down) para un videojuego indie estilo pueblo español. Es una plantilla de diseño, no hace falta pixel art ni acabado final. Quiero calles claras y solares numerados visibles.
+
+DISTRIBUCIÓN DEL PUEBLO:
+
+Una CALLE PRINCIPAL horizontal que cruza el centro. De ella salen 2 calles secundarias hacia arriba y 1 hacia abajo. En el centro hay una PLAZA PEQUEÑA con árboles y un banco.
+
+EDIFICIOS (etiquetados con texto legible):
+
+1. GESTORÍA (oficina del jugador) — en la plaza central, la más vistosa, 2 plantas.
+2. TIENDA (decoración) — junto a la gestoría, misma manzana.
+3. PANADERÍA "El Horno" (Don Emilio) — calle principal, lado derecho.
+4. CAFETERÍA "La Rosa" (Rosa Moreno) — calle principal, lado derecho, junto a panadería.
+5. PASTELERÍA "Delicias" (Sara) — calle principal, lado izquierdo.
+6. FERRETERÍA "Mendoza S.L." (Carlos Mendoza) — calle secundaria arriba (lado este).
+7. GIMNASIO "Fuerza Total" (Sandra López) — calle secundaria abajo (sur).
+8. GRANJA "El Roble" (Roberto) — afueras noroeste, con campos, granero y corral.
+9. TIENDA DE MÚSICA "Acordes" (Julia) — calle secundaria arriba (lado oeste).
+10. BAZAR "Oriente Express" (Sra. Chen) — calle secundaria arriba (oeste), junto a tienda música.
+11. HUERTA FRESCA (Héctor & Laura) — afueras suroeste, con invernaderos e hileras de cultivos.
+
+ELEMENTOS NATURALES:
+- Un RÍO cruza el mapa de norte a sur por el lado este.
+- Un LAGO/ESTANQUE pequeño al noreste, cerca de la granja.
+- ÁRBOLES alineados en calles, un bosquecillo pequeño al norte.
+- Aceras en la calle principal.
+
+EXTRAS:
+- "SPAWN" (entrada del jugador) marcado en la parte inferior del mapa.
+- Carretera de entrada desde el sur hasta la plaza.
+- Solares vacíos numerados (S1, S2, S3) para EXPANSIÓN FUTURA (tienda, banco, etc.).
+
+ESTILO: Líneas claras, colores planos, cuadrícula 48×48px de referencia visible. Texto etiquetando cada edificio. Vista 100% cenital (no isométrica). Sin sombras complejas. Fondo beige claro.

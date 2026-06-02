@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.noop"
+type="PackedDataContainer"
+uid="uid://c1rnfl5a2xaic"
+path="res://.godot/imported/Carry_Idle_Down.aseprite-2fb6b732c992c09f4d514bde75c16201.res"
+
+[deps]
+
+source_file="res://Resources/Personaje/Animations/Carry_Idle/Carry_Idle_Down.aseprite"
+dest_files=["res://.godot/imported/Carry_Idle_Down.aseprite-2fb6b732c992c09f4d514bde75c16201.res"]
+
+[params]
+

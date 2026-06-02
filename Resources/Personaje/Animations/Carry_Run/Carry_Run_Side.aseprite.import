@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.noop"
+type="PackedDataContainer"
+uid="uid://cupu4mg2yf805"
+path="res://.godot/imported/Carry_Run_Side.aseprite-005695a9ab1bb60d352a51785f73d570.res"
+
+[deps]
+
+source_file="res://Resources/Personaje/Animations/Carry_Run/Carry_Run_Side.aseprite"
+dest_files=["res://.godot/imported/Carry_Run_Side.aseprite-005695a9ab1bb60d352a51785f73d570.res"]
+
+[params]
+

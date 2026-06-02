@@ -1,0 +1,451 @@
+[gd_scene format=3 uid="uid://cdoian5rwrnv1"]
+
+[ext_resource type="Script" uid="uid://igugd2x8shmt" path="res://scripts/Impuestos.gd" id="1"]
+
+[node name="Impuestos" type="Control" unique_id=46907843]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="MainMargin" type="VBoxContainer" parent="." unique_id=1808168246]
+layout_mode = 1
+offset_right = 640.0
+offset_bottom = 349.0
+theme_override_constants/separation = 3
+
+[node name="PanelResumenFiscal" type="Panel" parent="MainMargin" unique_id=865094553]
+custom_minimum_size = Vector2(0, 24)
+layout_mode = 2
+size_flags_vertical = 0
+
+[node name="ResumenGrid" type="VBoxContainer" parent="MainMargin/PanelResumenFiscal" unique_id=801589465]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 1.0
+offset_top = 160.0
+offset_right = -3.0
+offset_bottom = -32.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 1
+
+[node name="LabelTitulo" type="Label" parent="MainMargin/PanelResumenFiscal/ResumenGrid" unique_id=361762060]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "RESUMEN FISCAL"
+
+[node name="LabelBaseImponible" type="Label" parent="MainMargin/PanelResumenFiscal/ResumenGrid" unique_id=558679009]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Base Imponible Total: --"
+
+[node name="LabelIvaSoportado" type="Label" parent="MainMargin/PanelResumenFiscal/ResumenGrid" unique_id=526112462]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "IVA Soportado: --"
+
+[node name="LabelIvaRepercutido" type="Label" parent="MainMargin/PanelResumenFiscal/ResumenGrid" unique_id=381608200]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "IVA Repercutido: --"
+
+[node name="LabelResultado" type="Label" parent="MainMargin/PanelResumenFiscal/ResumenGrid" unique_id=842624681]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Resultado: --"
+
+[node name="LabelFacturasIncluidas" type="Label" parent="MainMargin/PanelResumenFiscal/ResumenGrid" unique_id=1990242828]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Facturas incluidas: --"
+
+[node name="LabelPendienteIva" type="Label" parent="MainMargin/PanelResumenFiscal/ResumenGrid" unique_id=791052691]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "IRPF pendiente de nominas"
+
+[node name="PanelFacturaActual" type="Panel" parent="MainMargin" unique_id=1946404446]
+custom_minimum_size = Vector2(0, 32)
+layout_mode = 2
+size_flags_vertical = 0
+
+[node name="FacturaVBox" type="VBoxContainer" parent="MainMargin/PanelFacturaActual" unique_id=166341894]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 1.0
+offset_top = 1.0
+offset_right = -1.0
+offset_bottom = -1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 2
+
+[node name="LabelContador" type="Label" parent="MainMargin/PanelFacturaActual/FacturaVBox" unique_id=1841268846]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Factura 1 de 1"
+
+[node name="LabelProveedor" type="Label" parent="MainMargin/PanelFacturaActual/FacturaVBox" unique_id=202829608]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Proveedor: --"
+
+[node name="LabelInfoLinea1" type="Label" parent="MainMargin/PanelFacturaActual/FacturaVBox" unique_id=1894991415]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Base: -- | IVA: -- | Pais: --"
+
+[node name="LabelInfoLinea2" type="Label" parent="MainMargin/PanelFacturaActual/FacturaVBox" unique_id=298487622]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Concepto: -- | Cuenta: --"
+
+[node name="PanelPreguntas" type="Panel" parent="MainMargin" unique_id=1057562014]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="PreguntasVBox" type="VBoxContainer" parent="MainMargin/PanelPreguntas" unique_id=1193859980]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 1.0
+offset_top = 32.0
+offset_right = -1.0
+offset_bottom = -1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 6
+
+[node name="P1_HBox" type="HBoxContainer" parent="MainMargin/PanelPreguntas/PreguntasVBox" unique_id=60076413]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="P1_Label" type="Label" parent="MainMargin/PanelPreguntas/PreguntasVBox/P1_HBox" unique_id=987385453]
+custom_minimum_size = Vector2(56, 9)
+layout_mode = 2
+text = "1. Incluir en liquidacion?"
+
+[node name="BtnP1_Si" type="TextureButton" parent="MainMargin/PanelPreguntas/PreguntasVBox/P1_HBox" unique_id=634081734]
+custom_minimum_size = Vector2(24, 9)
+layout_mode = 2
+
+[node name="Lbl_Valor" type="Label" parent="MainMargin/PanelPreguntas/PreguntasVBox/P1_HBox/BtnP1_Si" unique_id=670971416]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Si"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BtnP1_No" type="TextureButton" parent="MainMargin/PanelPreguntas/PreguntasVBox/P1_HBox" unique_id=1273942395]
+custom_minimum_size = Vector2(24, 9)
+layout_mode = 2
+
+[node name="Lbl_Valor" type="Label" parent="MainMargin/PanelPreguntas/PreguntasVBox/P1_HBox/BtnP1_No" unique_id=1414316128]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "No"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="P2_HBox" type="HBoxContainer" parent="MainMargin/PanelPreguntas/PreguntasVBox" unique_id=1555281119]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="P2_Label" type="Label" parent="MainMargin/PanelPreguntas/PreguntasVBox/P2_HBox" unique_id=95520123]
+custom_minimum_size = Vector2(56, 9)
+layout_mode = 2
+text = "2. Tipo de operacion?"
+
+[node name="BtnP2_Venta" type="TextureButton" parent="MainMargin/PanelPreguntas/PreguntasVBox/P2_HBox" unique_id=857678293]
+custom_minimum_size = Vector2(24, 9)
+layout_mode = 2
+
+[node name="Lbl_Valor" type="Label" parent="MainMargin/PanelPreguntas/PreguntasVBox/P2_HBox/BtnP2_Venta" unique_id=1295035344]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Venta"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BtnP2_Compra" type="TextureButton" parent="MainMargin/PanelPreguntas/PreguntasVBox/P2_HBox" unique_id=2058938398]
+custom_minimum_size = Vector2(24, 9)
+layout_mode = 2
+
+[node name="Lbl_Valor" type="Label" parent="MainMargin/PanelPreguntas/PreguntasVBox/P2_HBox/BtnP2_Compra" unique_id=1200367856]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Compra"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="P3_HBox" type="HBoxContainer" parent="MainMargin/PanelPreguntas/PreguntasVBox" unique_id=299222841]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="P3_Label" type="Label" parent="MainMargin/PanelPreguntas/PreguntasVBox/P3_HBox" unique_id=1427376109]
+custom_minimum_size = Vector2(56, 9)
+layout_mode = 2
+text = "3. Tipo de IVA?"
+
+[node name="BtnP3_Usar" type="TextureButton" parent="MainMargin/PanelPreguntas/PreguntasVBox/P3_HBox" unique_id=879883864]
+custom_minimum_size = Vector2(24, 9)
+layout_mode = 2
+
+[node name="Lbl_Valor" type="Label" parent="MainMargin/PanelPreguntas/PreguntasVBox/P3_HBox/BtnP3_Usar" unique_id=1265016814]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Usar"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BtnP3_21" type="TextureButton" parent="MainMargin/PanelPreguntas/PreguntasVBox/P3_HBox" unique_id=106704308]
+custom_minimum_size = Vector2(18, 9)
+layout_mode = 2
+
+[node name="Lbl_Valor" type="Label" parent="MainMargin/PanelPreguntas/PreguntasVBox/P3_HBox/BtnP3_21" unique_id=995248198]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "21%"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BtnP3_10" type="TextureButton" parent="MainMargin/PanelPreguntas/PreguntasVBox/P3_HBox" unique_id=1034112889]
+custom_minimum_size = Vector2(18, 9)
+layout_mode = 2
+
+[node name="Lbl_Valor" type="Label" parent="MainMargin/PanelPreguntas/PreguntasVBox/P3_HBox/BtnP3_10" unique_id=1385751605]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "10%"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BtnP3_4" type="TextureButton" parent="MainMargin/PanelPreguntas/PreguntasVBox/P3_HBox" unique_id=1110468217]
+custom_minimum_size = Vector2(18, 9)
+layout_mode = 2
+
+[node name="Lbl_Valor" type="Label" parent="MainMargin/PanelPreguntas/PreguntasVBox/P3_HBox/BtnP3_4" unique_id=1857801452]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "4%"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BtnP3_0" type="TextureButton" parent="MainMargin/PanelPreguntas/PreguntasVBox/P3_HBox" unique_id=460425303]
+custom_minimum_size = Vector2(18, 9)
+layout_mode = 2
+
+[node name="Lbl_Valor" type="Label" parent="MainMargin/PanelPreguntas/PreguntasVBox/P3_HBox/BtnP3_0" unique_id=1043264722]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "0%"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="P4_VBox" type="VBoxContainer" parent="MainMargin/PanelPreguntas/PreguntasVBox" unique_id=1703273921]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 2
+
+[node name="P4_HBox" type="HBoxContainer" parent="MainMargin/PanelPreguntas/PreguntasVBox/P4_VBox" unique_id=2096024818]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="P4_Label" type="Label" parent="MainMargin/PanelPreguntas/PreguntasVBox/P4_VBox/P4_HBox" unique_id=2070755405]
+custom_minimum_size = Vector2(56, 9)
+layout_mode = 2
+text = "4. Cuenta PGC?"
+
+[node name="BtnP4_Usar" type="TextureButton" parent="MainMargin/PanelPreguntas/PreguntasVBox/P4_VBox/P4_HBox" unique_id=160151010]
+custom_minimum_size = Vector2(24, 9)
+layout_mode = 2
+
+[node name="Lbl_Valor" type="Label" parent="MainMargin/PanelPreguntas/PreguntasVBox/P4_VBox/P4_HBox/BtnP4_Usar" unique_id=1016409254]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Usar"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BtnP4_Cambiar" type="TextureButton" parent="MainMargin/PanelPreguntas/PreguntasVBox/P4_VBox/P4_HBox" unique_id=1850796624]
+custom_minimum_size = Vector2(24, 9)
+layout_mode = 2
+
+[node name="Lbl_Valor" type="Label" parent="MainMargin/PanelPreguntas/PreguntasVBox/P4_VBox/P4_HBox/BtnP4_Cambiar" unique_id=65915655]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Cambiar"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="P4_AltHBox" type="GridContainer" parent="MainMargin/PanelPreguntas/PreguntasVBox/P4_VBox" unique_id=1632729434]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 3
+columns = 5
+
+[node name="HBoxAcciones" type="HBoxContainer" parent="MainMargin" unique_id=637082178]
+custom_minimum_size = Vector2(0, 13)
+layout_mode = 2
+size_flags_vertical = 0
+
+[node name="FeedbackLabel" type="Label" parent="MainMargin/HBoxAcciones" unique_id=819132130]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Cargando facturas..."
+
+[node name="BtnSiguienteFactura" type="TextureButton" parent="MainMargin/HBoxAcciones" unique_id=232744368]
+custom_minimum_size = Vector2(64, 0)
+layout_mode = 2
+disabled = true
+
+[node name="Lbl_SiguienteTexto" type="Label" parent="MainMargin/HBoxAcciones/BtnSiguienteFactura" unique_id=1989788212]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Siguiente factura ->"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BtnPresentar" type="TextureButton" parent="MainMargin/HBoxAcciones" unique_id=54843683]
+custom_minimum_size = Vector2(64, 0)
+layout_mode = 2
+
+[node name="Lbl_Valor" type="Label" parent="MainMargin/HBoxAcciones/BtnPresentar" unique_id=1742445119]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Presentar liquidacion"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="PanelExcepciones" type="Panel" parent="MainMargin" unique_id=1108290817]
+custom_minimum_size = Vector2(0, 8)
+layout_mode = 2
+size_flags_vertical = 0
+
+[node name="LabelEstadoLiquidacion" type="Label" parent="MainMargin/PanelExcepciones" unique_id=46596350]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 3.0
+offset_top = 1.0
+offset_right = -3.0
+offset_bottom = -1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Estado: --"
+
+[node name="ContenedorUi" type="Control" parent="." unique_id=1123222812]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 2.0
+offset_bottom = 2.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="BotonSiguiente" type="TextureButton" parent="ContenedorUi" unique_id=2115749981]
+layout_mode = 1
+anchors_preset = -1
+offset_left = 428.0
+offset_top = 288.0
+offset_right = 476.0
+offset_bottom = 305.0
+grow_horizontal = 0
+grow_vertical = 0
+
+[node name="Lbl_SiguienteTexto" type="Label" parent="ContenedorUi/BotonSiguiente" unique_id=1661478552]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -17.081001
+anchor_top = -29.282001
+anchor_right = -17.081001
+anchor_bottom = -28.19
+offset_left = 815.88806
+offset_top = 481.79404
+offset_right = 887.88806
+offset_bottom = 510.41403
+text = "Siguiente ->"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BotonSaltar" type="TextureButton" parent="ContenedorUi"]
+layout_mode = 0
+offset_left = 480
+offset_top = 288
+offset_right = 600
+offset_bottom = 308
+
+[node name="Lbl_SaltarTexto" type="Label" parent="ContenedorUi/BotonSaltar"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Saltar minijuego ->"
+horizontal_alignment = 1
+vertical_alignment = 1

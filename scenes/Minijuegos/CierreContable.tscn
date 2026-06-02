@@ -1,0 +1,577 @@
+[gd_scene format=3 uid="uid://d00us0oqa5mb5"]
+
+[ext_resource type="Script" uid="uid://c5y0cmut340df" path="res://scripts/CierreContable.gd" id="1"]
+[ext_resource type="Script" uid="uid://clfh2hbars40t" path="res://scripts/DropSlot.gd" id="3"]
+
+[node name="CierreContable" type="Control" unique_id=437613782]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="MainMargin" type="VBoxContainer" parent="." unique_id=2068827463]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1
+anchor_bottom = 1
+offset_right = 0
+offset_bottom = 0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 6
+
+[node name="PanelCierre" type="Panel" parent="MainMargin" unique_id=673596444]
+custom_minimum_size = Vector2(0, 96)
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="VBox" type="VBoxContainer" parent="MainMargin/PanelCierre" unique_id=336117041]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 4
+
+[node name="LabelTitulo" type="Label" parent="MainMargin/PanelCierre/VBox" unique_id=1503059420]
+mouse_filter = 2
+layout_mode = 2
+size_flags_horizontal = 3
+text = "CIERRE CONTABLE"
+[node name="ProgressIndicator" type="HBoxContainer" parent="MainMargin/PanelCierre/VBox" unique_id=1268113053]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 4
+
+[node name="PasoBlock1" type="Panel" parent="MainMargin/PanelCierre/VBox/ProgressIndicator" unique_id=416392749]
+custom_minimum_size = Vector2(32, 11)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="LabelPasoNum1" type="Label" parent="MainMargin/PanelCierre/VBox/ProgressIndicator/PasoBlock1" unique_id=498290261]
+mouse_filter = 2
+layout_mode = 0
+offset_left = 1
+offset_top = 1
+offset_right = 7
+offset_bottom = 9
+text = "1"
+[node name="LabelPasoText1" type="Label" parent="MainMargin/PanelCierre/VBox/ProgressIndicator/PasoBlock1" unique_id=998007319]
+mouse_filter = 2
+layout_mode = 0
+offset_left = 7
+offset_top = 1
+offset_right = 32
+offset_bottom = 9
+text = "Cerrar Ingresos"
+[node name="Flecha1" type="Label" parent="MainMargin/PanelCierre/VBox/ProgressIndicator" unique_id=1463997205]
+mouse_filter = 2
+custom_minimum_size = Vector2(5, 11)
+layout_mode = 2
+text = " "
+[node name="PasoBlock2" type="Panel" parent="MainMargin/PanelCierre/VBox/ProgressIndicator" unique_id=588087542]
+custom_minimum_size = Vector2(32, 11)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="LabelPasoNum2" type="Label" parent="MainMargin/PanelCierre/VBox/ProgressIndicator/PasoBlock2" unique_id=1858592262]
+mouse_filter = 2
+layout_mode = 0
+offset_left = 1
+offset_top = 1
+offset_right = 7
+offset_bottom = 9
+text = "2"
+[node name="LabelPasoText2" type="Label" parent="MainMargin/PanelCierre/VBox/ProgressIndicator/PasoBlock2" unique_id=705180273]
+mouse_filter = 2
+layout_mode = 0
+offset_left = 7
+offset_top = 1
+offset_right = 32
+offset_bottom = 9
+text = "Cerrar Gastos"
+[node name="Flecha2" type="Label" parent="MainMargin/PanelCierre/VBox/ProgressIndicator" unique_id=2055630204]
+mouse_filter = 2
+custom_minimum_size = Vector2(5, 11)
+layout_mode = 2
+text = " "
+[node name="PasoBlock3" type="Panel" parent="MainMargin/PanelCierre/VBox/ProgressIndicator" unique_id=416392751]
+custom_minimum_size = Vector2(32, 11)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="LabelPasoNum3" type="Label" parent="MainMargin/PanelCierre/VBox/ProgressIndicator/PasoBlock3" unique_id=498290262]
+mouse_filter = 2
+layout_mode = 0
+offset_left = 1
+offset_top = 1
+offset_right = 7
+offset_bottom = 9
+text = "3"
+[node name="LabelPasoText3" type="Label" parent="MainMargin/PanelCierre/VBox/ProgressIndicator/PasoBlock3" unique_id=998007321]
+mouse_filter = 2
+layout_mode = 0
+offset_left = 7
+offset_top = 1
+offset_right = 32
+offset_bottom = 9
+text = "IS"
+[node name="Flecha3" type="Label" parent="MainMargin/PanelCierre/VBox/ProgressIndicator" unique_id=1463997207]
+mouse_filter = 2
+custom_minimum_size = Vector2(5, 11)
+layout_mode = 2
+text = " "
+[node name="PasoBlock4" type="Panel" parent="MainMargin/PanelCierre/VBox/ProgressIndicator" unique_id=588087544]
+custom_minimum_size = Vector2(32, 11)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="LabelPasoNum4" type="Label" parent="MainMargin/PanelCierre/VBox/ProgressIndicator/PasoBlock4" unique_id=1858592263]
+mouse_filter = 2
+layout_mode = 0
+offset_left = 1
+offset_top = 1
+offset_right = 7
+offset_bottom = 9
+text = "4"
+[node name="LabelPasoText4" type="Label" parent="MainMargin/PanelCierre/VBox/ProgressIndicator/PasoBlock4" unique_id=705180274]
+mouse_filter = 2
+layout_mode = 0
+offset_left = 7
+offset_top = 1
+offset_right = 32
+offset_bottom = 9
+text = "Asiento Cierre"
+[node name="StepContainer" type="Control" parent="MainMargin/PanelCierre/VBox" unique_id=1274529485]
+custom_minimum_size = Vector2(0, 72)
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Step1Content" type="VBoxContainer" parent="MainMargin/PanelCierre/VBox/StepContainer" unique_id=1906787591]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 4
+
+[node name="LabelInstrucciones1" type="Label" parent="MainMargin/PanelCierre/VBox/StepContainer/Step1Content" unique_id=586741198]
+mouse_filter = 2
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Arrastra cada INGRESO sobre el recuadro CIERRE"
+[node name="HBoxMain1" type="HBoxContainer" parent="MainMargin/PanelCierre/VBox/StepContainer/Step1Content" unique_id=457046054]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="PanelCuentas1" type="Panel" parent="MainMargin/PanelCierre/VBox/StepContainer/Step1Content/HBoxMain1" unique_id=1836660656]
+custom_minimum_size = Vector2(80, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Scroll1" type="ScrollContainer" parent="MainMargin/PanelCierre/VBox/StepContainer/Step1Content/HBoxMain1/PanelCuentas1" unique_id=754406346]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="CuentasContainer" type="VBoxContainer" parent="MainMargin/PanelCierre/VBox/StepContainer/Step1Content/HBoxMain1/PanelCuentas1/Scroll1" unique_id=1301396758]
+layout_mode = 2
+
+[node name="PanelDrop1" type="Panel" parent="MainMargin/PanelCierre/VBox/StepContainer/Step1Content/HBoxMain1" unique_id=647512267]
+custom_minimum_size = Vector2(64, 0)
+layout_mode = 2
+size_flags_horizontal = 2
+
+[node name="DropZone1" type="Panel" parent="MainMargin/PanelCierre/VBox/StepContainer/Step1Content/HBoxMain1/PanelDrop1" unique_id=1308366906]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("3")
+multiple = true
+
+[node name="LabelTotalCerrado" type="Label" parent="MainMargin/PanelCierre/VBox/StepContainer/Step1Content/HBoxMain1/PanelDrop1" unique_id=816722973]
+mouse_filter = 2
+layout_mode = 0
+offset_left = 3
+offset_top = 3
+offset_right = 64
+offset_bottom = 11
+text = "Cerrados: 0"
+[node name="Step2Content" type="VBoxContainer" parent="MainMargin/PanelCierre/VBox/StepContainer" unique_id=902465503]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 4
+
+[node name="LabelInstrucciones2" type="Label" parent="MainMargin/PanelCierre/VBox/StepContainer/Step2Content" unique_id=814500860]
+mouse_filter = 2
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Arrastra cada GASTO sobre el recuadro CIERRE"
+[node name="LabelResumen" type="Label" parent="MainMargin/PanelCierre/VBox/StepContainer/Step2Content" unique_id=329104674]
+mouse_filter = 2
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Ingresos: 0.00   |  Gastos: 0.00   |  Resultado bruto: 0.00 "
+[node name="HBoxMain2" type="HBoxContainer" parent="MainMargin/PanelCierre/VBox/StepContainer/Step2Content" unique_id=1064232859]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="PanelCuentas2" type="Panel" parent="MainMargin/PanelCierre/VBox/StepContainer/Step2Content/HBoxMain2" unique_id=1836660657]
+custom_minimum_size = Vector2(80, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Scroll2" type="ScrollContainer" parent="MainMargin/PanelCierre/VBox/StepContainer/Step2Content/HBoxMain2/PanelCuentas2" unique_id=754406347]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="CuentasContainer" type="VBoxContainer" parent="MainMargin/PanelCierre/VBox/StepContainer/Step2Content/HBoxMain2/PanelCuentas2/Scroll2" unique_id=1301396759]
+layout_mode = 2
+
+[node name="PanelDrop2" type="Panel" parent="MainMargin/PanelCierre/VBox/StepContainer/Step2Content/HBoxMain2" unique_id=647512268]
+custom_minimum_size = Vector2(64, 0)
+layout_mode = 2
+size_flags_horizontal = 2
+
+[node name="DropZone2" type="Panel" parent="MainMargin/PanelCierre/VBox/StepContainer/Step2Content/HBoxMain2/PanelDrop2" unique_id=1308366907]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("3")
+multiple = true
+
+[node name="LabelTotalCerrado2" type="Label" parent="MainMargin/PanelCierre/VBox/StepContainer/Step2Content/HBoxMain2/PanelDrop2" unique_id=816722974]
+mouse_filter = 2
+layout_mode = 0
+offset_left = 3
+offset_top = 3
+offset_right = 64
+offset_bottom = 11
+text = "Cerrados: 0"
+[node name="Step3Content" type="VBoxContainer" parent="MainMargin/PanelCierre/VBox/StepContainer" unique_id=1046190858]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 4
+
+[node name="LabelInstrucciones3" type="Label" parent="MainMargin/PanelCierre/VBox/StepContainer/Step3Content" unique_id=2115176870]
+mouse_filter = 2
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Calcula el Impuesto de Sociedades"
+[node name="LabelResultadoBruto" type="Label" parent="MainMargin/PanelCierre/VBox/StepContainer/Step3Content" unique_id=1656676257]
+mouse_filter = 2
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Resultado antes de IS: 0.00   |  Tipo: 25%"
+[node name="LabelResultadoNeto" type="Label" parent="MainMargin/PanelCierre/VBox/StepContainer/Step3Content" unique_id=1423304480]
+mouse_filter = 2
+layout_mode = 2
+size_flags_horizontal = 3
+[node name="HBoxAsientoIS" type="HBoxContainer" parent="MainMargin/PanelCierre/VBox/StepContainer/Step3Content" unique_id=1064232860]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="ColumnaDebeIS" type="VBoxContainer" parent="MainMargin/PanelCierre/VBox/StepContainer/Step3Content/HBoxAsientoIS" unique_id=995730107]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="LabelDebeIS" type="Label" parent="MainMargin/PanelCierre/VBox/StepContainer/Step3Content/HBoxAsientoIS/ColumnaDebeIS" unique_id=1891684995]
+mouse_filter = 2
+layout_mode = 2
+text = "DEBE"
+[node name="SlotCuenta630" type="Panel" parent="MainMargin/PanelCierre/VBox/StepContainer/Step3Content/HBoxAsientoIS/ColumnaDebeIS" unique_id=1234567890]
+custom_minimum_size = Vector2(48, 12)
+layout_mode = 2
+script = ExtResource("3")
+slot_index = 0
+
+[node name="SlotImporte630" type="Panel" parent="MainMargin/PanelCierre/VBox/StepContainer/Step3Content/HBoxAsientoIS/ColumnaDebeIS" unique_id=88246657]
+custom_minimum_size = Vector2(32, 12)
+layout_mode = 2
+script = ExtResource("3")
+slot_index = 1
+
+[node name="ColumnaHaberIS" type="VBoxContainer" parent="MainMargin/PanelCierre/VBox/StepContainer/Step3Content/HBoxAsientoIS" unique_id=353435099]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="LabelHaberIS" type="Label" parent="MainMargin/PanelCierre/VBox/StepContainer/Step3Content/HBoxAsientoIS/ColumnaHaberIS" unique_id=1638221428]
+mouse_filter = 2
+layout_mode = 2
+text = "HABER"
+[node name="SlotCuenta475" type="Panel" parent="MainMargin/PanelCierre/VBox/StepContainer/Step3Content/HBoxAsientoIS/ColumnaHaberIS" unique_id=1234567891]
+custom_minimum_size = Vector2(48, 12)
+layout_mode = 2
+script = ExtResource("3")
+slot_index = 2
+
+[node name="SlotImporte475" type="Panel" parent="MainMargin/PanelCierre/VBox/StepContainer/Step3Content/HBoxAsientoIS/ColumnaHaberIS" unique_id=1264787112]
+custom_minimum_size = Vector2(32, 12)
+layout_mode = 2
+script = ExtResource("3")
+slot_index = 3
+
+[node name="PoolScrollIS" type="ScrollContainer" parent="MainMargin/PanelCierre/VBox/StepContainer/Step3Content" unique_id=754406348]
+custom_minimum_size = Vector2(0, 24)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="PoolContainerIS" type="FlowContainer" parent="MainMargin/PanelCierre/VBox/StepContainer/Step3Content/PoolScrollIS" unique_id=1301396760]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="LabelProgresoIS" type="Label" parent="MainMargin/PanelCierre/VBox/StepContainer/Step3Content" unique_id=1969806381]
+mouse_filter = 2
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Colocadas: 0 / 0"
+[node name="Step4Content" type="VBoxContainer" parent="MainMargin/PanelCierre/VBox/StepContainer" unique_id=1046190859]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 4
+
+[node name="LabelInstrucciones4" type="Label" parent="MainMargin/PanelCierre/VBox/StepContainer/Step4Content" unique_id=2115176871]
+mouse_filter = 2
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Completa el asiento de cierre bloque por bloque"
+[node name="HBoxResumenBar4" type="HBoxContainer" parent="MainMargin/PanelCierre/VBox/StepContainer/Step4Content" unique_id=1217865240]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 8
+
+[node name="LabelResumIngresos4" type="Label" parent="MainMargin/PanelCierre/VBox/StepContainer/Step4Content/HBoxResumenBar4" unique_id=1656676258]
+mouse_filter = 2
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Ingresos: 0.00 "
+[node name="ResumBarSep1" type="Label" parent="MainMargin/PanelCierre/VBox/StepContainer/Step4Content/HBoxResumenBar4" unique_id=1656676259]
+mouse_filter = 2
+layout_mode = 2
+text = "|"
+[node name="LabelResumGastos4" type="Label" parent="MainMargin/PanelCierre/VBox/StepContainer/Step4Content/HBoxResumenBar4" unique_id=1423304482]
+mouse_filter = 2
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Gastos: 0.00 "
+[node name="ResumBarSep2" type="Label" parent="MainMargin/PanelCierre/VBox/StepContainer/Step4Content/HBoxResumenBar4" unique_id=1423304483]
+mouse_filter = 2
+layout_mode = 2
+text = "|"
+[node name="LabelResumResultado4" type="Label" parent="MainMargin/PanelCierre/VBox/StepContainer/Step4Content/HBoxResumenBar4" unique_id=491067072]
+mouse_filter = 2
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Resultado: 0.00 "
+[node name="HBoxBlockIndicator4" type="HBoxContainer" parent="MainMargin/PanelCierre/VBox/StepContainer/Step4Content" unique_id=1268113054]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 4
+
+[node name="BlockDot4_1" type="Panel" parent="MainMargin/PanelCierre/VBox/StepContainer/Step4Content/HBoxBlockIndicator4" unique_id=416392750]
+custom_minimum_size = Vector2(8, 8)
+layout_mode = 2
+
+[node name="BlockFlecha4_1" type="Label" parent="MainMargin/PanelCierre/VBox/StepContainer/Step4Content/HBoxBlockIndicator4" unique_id=1463997206]
+mouse_filter = 2
+custom_minimum_size = Vector2(5, 8)
+layout_mode = 2
+text = " "
+[node name="BlockDot4_2" type="Panel" parent="MainMargin/PanelCierre/VBox/StepContainer/Step4Content/HBoxBlockIndicator4" unique_id=588087543]
+custom_minimum_size = Vector2(8, 8)
+layout_mode = 2
+
+[node name="BlockFlecha4_2" type="Label" parent="MainMargin/PanelCierre/VBox/StepContainer/Step4Content/HBoxBlockIndicator4" unique_id=2055630205]
+mouse_filter = 2
+custom_minimum_size = Vector2(5, 8)
+layout_mode = 2
+text = " "
+[node name="BlockDot4_3" type="Panel" parent="MainMargin/PanelCierre/VBox/StepContainer/Step4Content/HBoxBlockIndicator4" unique_id=430617287]
+custom_minimum_size = Vector2(8, 8)
+layout_mode = 2
+
+[node name="LabelBlockTitle" type="Label" parent="MainMargin/PanelCierre/VBox/StepContainer/Step4Content" unique_id=998007320]
+mouse_filter = 2
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Bloque 1: Cierre de Ingresos"
+[node name="ScrollBlock4" type="ScrollContainer" parent="MainMargin/PanelCierre/VBox/StepContainer/Step4Content" unique_id=754406349]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="BlockRowsContainer4" type="VBoxContainer" parent="MainMargin/PanelCierre/VBox/StepContainer/Step4Content/ScrollBlock4" unique_id=1301396761]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="TableHBox" type="HBoxContainer" parent="MainMargin/PanelCierre/VBox/StepContainer/Step4Content/ScrollBlock4/BlockRowsContainer4"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="ColDebe" type="VBoxContainer" parent="MainMargin/PanelCierre/VBox/StepContainer/Step4Content/ScrollBlock4/BlockRowsContainer4/TableHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="HdrDebe" type="Label" parent="MainMargin/PanelCierre/VBox/StepContainer/Step4Content/ScrollBlock4/BlockRowsContainer4/TableHBox/ColDebe"]
+mouse_filter = 2
+layout_mode = 2
+text = "DEBE"
+theme_override_colors/font_color = Color(0.129, 0.588, 0.953, 1)
+theme_override_font_sizes/font_size = 10
+
+[node name="ColSep" type="VBoxContainer" parent="MainMargin/PanelCierre/VBox/StepContainer/Step4Content/ScrollBlock4/BlockRowsContainer4/TableHBox"]
+custom_minimum_size = Vector2(40, 0)
+layout_mode = 2
+size_flags_horizontal = 0
+
+[node name="HdrSep" type="Label" parent="MainMargin/PanelCierre/VBox/StepContainer/Step4Content/ScrollBlock4/BlockRowsContainer4/TableHBox/ColSep"]
+mouse_filter = 2
+layout_mode = 2
+text = ""
+
+[node name="ColHaber" type="VBoxContainer" parent="MainMargin/PanelCierre/VBox/StepContainer/Step4Content/ScrollBlock4/BlockRowsContainer4/TableHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="HdrHaber" type="Label" parent="MainMargin/PanelCierre/VBox/StepContainer/Step4Content/ScrollBlock4/BlockRowsContainer4/TableHBox/ColHaber"]
+mouse_filter = 2
+layout_mode = 2
+text = "HABER"
+theme_override_colors/font_color = Color(0.298, 0.686, 0.314, 1)
+theme_override_font_sizes/font_size = 10
+
+[node name="LabelBlockProgress4" type="Label" parent="MainMargin/PanelCierre/VBox/StepContainer/Step4Content" unique_id=1969806382]
+mouse_filter = 2
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Colocadas: 0 / 0"
+[node name="PoolScroll4" type="ScrollContainer" parent="MainMargin/PanelCierre/VBox/StepContainer/Step4Content" unique_id=754406350]
+custom_minimum_size = Vector2(0, 24)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="PoolContainer4" type="FlowContainer" parent="MainMargin/PanelCierre/VBox/StepContainer/Step4Content/PoolScroll4" unique_id=1301396762]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="HBoxBlockNav4" type="HBoxContainer" parent="MainMargin/PanelCierre/VBox/StepContainer/Step4Content" unique_id=299434218]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 8
+
+[node name="HSeparator4" type="Control" parent="MainMargin/PanelCierre/VBox/StepContainer/Step4Content/HBoxBlockNav4" unique_id=1979484843]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="BotonSiguienteBloque4" type="TextureButton" parent="MainMargin/PanelCierre/VBox/StepContainer/Step4Content/HBoxBlockNav4" unique_id=1017129489]
+custom_minimum_size = Vector2(56, 13)
+layout_mode = 2
+
+
+[node name="Lbl_SiguienteTexto" type="Label" parent="MainMargin/PanelCierre/VBox/StepContainer/Step4Content/HBoxBlockNav4/BotonSiguienteBloque4"]
+mouse_filter = 2
+layout_mode = 1
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+text = "Siguiente bloque  "
+[node name="HintLabel" type="Label" parent="MainMargin/PanelCierre/VBox" unique_id=1738216307]
+mouse_filter = 2
+custom_minimum_size = Vector2(0, 8)
+layout_mode = 2
+size_flags_horizontal = 3
+[node name="HBoxAyuda" type="HBoxContainer" parent="MainMargin/PanelCierre/VBox" unique_id=1742892520]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 8
+
+[node name="BotonAyuda" type="TextureButton" parent="MainMargin/PanelCierre/VBox/HBoxAyuda" unique_id=427296715]
+custom_minimum_size = Vector2(32, 11)
+layout_mode = 2
+
+
+[node name="Lbl_Valor" type="Label" parent="MainMargin/PanelCierre/VBox/HBoxAyuda/BotonAyuda"]
+mouse_filter = 2
+layout_mode = 1
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+text = "Ayuda"
+[node name="FeedbackLabel" type="Label" parent="MainMargin/PanelCierre/VBox/HBoxAyuda" unique_id=1938529126]
+mouse_filter = 2
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Cargando..."
+[node name="HBoxSiguiente" type="HBoxContainer" parent="MainMargin/PanelCierre/VBox" unique_id=299434217]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 8
+
+[node name="HSeparator" type="Control" parent="MainMargin/PanelCierre/VBox/HBoxSiguiente" unique_id=1979484842]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="BotonSiguientePaso" type="TextureButton" parent="MainMargin/PanelCierre/VBox/HBoxSiguiente" unique_id=1017129488]
+custom_minimum_size = Vector2(48, 15)
+layout_mode = 2
+
+
+[node name="Lbl_SiguienteTexto" type="Label" parent="MainMargin/PanelCierre/VBox/HBoxSiguiente/BotonSiguientePaso"]
+mouse_filter = 2
+layout_mode = 1
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+text = "Siguiente  "

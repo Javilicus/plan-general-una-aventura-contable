@@ -1,0 +1,426 @@
+[gd_scene format=3 uid="uid://clbiudj4h4b07"]
+
+[ext_resource type="Texture2D" uid="uid://0lx3n3yfiya4" path="res://Resources/Minigames/RecepcionFactura1/Gemini_Generated_Image_c4bw9cc4bw9cc4bw.png" id="1_ah7ek"]
+[ext_resource type="Script" uid="uid://c5pmu4faq80ri" path="res://scenes/Minijuegos/RecepcionFactura.gd" id="1_kc67o"]
+[ext_resource type="Texture2D" uid="uid://b73l2ecnf6awm" path="res://Resources/UI/Sueltos/tile_r01_c35.png" id="2_engc8"]
+[ext_resource type="Texture2D" uid="uid://bmt0ikj4m8pm4" path="res://Resources/UI/Sueltos/tile_r04_c46.png" id="3_evsme"]
+[ext_resource type="Texture2D" uid="uid://djsv2856kfd3k" path="res://Resources/UI/Sueltos/tile_r01_c36.png" id="3_rut8k"]
+[ext_resource type="Texture2D" uid="uid://8461fgnt0qj6" path="res://Resources/UI/Sueltos/tile_r01_c37.png" id="4_u5jhd"]
+[ext_resource type="Texture2D" uid="uid://btghkcbd576vh" path="res://Resources/UI/Sueltos/tile_r04_c48.png" id="4_x57xq"]
+[ext_resource type="Texture2D" uid="uid://w0thtsv7y8iu" path="res://Resources/UI/Sueltos/tile_r04_c47.png" id="5_0kkrv"]
+[ext_resource type="Texture2D" uid="uid://c3y1qsmx4rsym" path="res://Resources/UI/Sueltos/tile_r01_c39.png" id="5_w4ymn"]
+[ext_resource type="Texture2D" uid="uid://ckcyskqxx0vnx" path="res://Resources/UI/Sueltos/tile_r01_c40.png" id="6_av8nd"]
+[ext_resource type="Texture2D" uid="uid://dtlp7ouoklkxi" path="res://Resources/UI/Sueltos/tile_r01_c41.png" id="7_gl8wh"]
+[ext_resource type="Texture2D" uid="uid://cvcb685odbboy" path="res://Resources/UI/Sueltos/tile_r01_c25.png" id="8_w4ymn"]
+[ext_resource type="Texture2D" uid="uid://cbs1amx0iav84" path="res://Resources/UI/Sueltos/tile_r01_c26.png" id="9_av8nd"]
+[ext_resource type="Texture2D" uid="uid://k1fidkeatbxd" path="res://Resources/UI/Sueltos/tile_r01_c27.png" id="10_gl8wh"]
+
+[node name="RecepcionFactura" type="Control" unique_id=529088852]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource("1_kc67o")
+button_fixed_height = 20
+label_width_min = 48
+label_width_ratio = 0.3
+label_bg_left = ExtResource("2_engc8")
+label_bg_center = ExtResource("3_rut8k")
+label_bg_right = ExtResource("4_u5jhd")
+tex_btn_bg_normal_left = ExtResource("5_w4ymn")
+tex_btn_bg_normal_center = ExtResource("6_av8nd")
+tex_btn_bg_normal_right = ExtResource("7_gl8wh")
+panel_bg_left = ExtResource("8_w4ymn")
+panel_bg_center = ExtResource("9_av8nd")
+panel_bg_right = ExtResource("10_gl8wh")
+
+[node name="ContenedorUI" type="Control" parent="." unique_id=1030472038]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="FondoPantalla" type="TextureRect" parent="ContenedorUI" unique_id=473636799]
+layout_mode = 0
+offset_right = 648
+offset_bottom = 376
+texture = ExtResource("1_ah7ek")
+expand_mode = 1
+
+[node name="PanelDetalleFactura" type="Panel" parent="ContenedorUI" unique_id=1509836675]
+layout_mode = 0
+offset_left = 368
+offset_top = 4
+offset_right = 640
+offset_bottom = 88
+
+[node name="Lbl_ResumenFactura" type="RichTextLabel" parent="ContenedorUI/PanelDetalleFactura" unique_id=1297467606]
+layout_mode = 0
+offset_left = 13
+offset_top = 19
+offset_right = 256
+offset_bottom = 64
+
+[node name="CamposVBox" type="VBoxContainer" parent="ContenedorUI" unique_id=999999999]
+layout_mode = 0
+offset_left = 80
+offset_top = 64
+offset_right = 344
+offset_bottom = 216
+theme_override_constants/separation = 4
+
+[node name="Campo_Numero" type="HBoxContainer" parent="ContenedorUI/CamposVBox" unique_id=29284920]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Lbl_Nombre" type="Label" parent="ContenedorUI/CamposVBox/Campo_Numero" unique_id=984021773]
+layout_mode = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureButton" type="TextureButton" parent="ContenedorUI/CamposVBox/Campo_Numero" unique_id=861749774]
+layout_mode = 2
+size_flags_horizontal = 3
+stretch_mode = 0
+
+[node name="Lbl_Valor" type="Label" parent="ContenedorUI/CamposVBox/Campo_Numero/TextureButton" unique_id=222189473]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Campo_Fecha" type="HBoxContainer" parent="ContenedorUI/CamposVBox" unique_id=779019434]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Lbl_Nombre" type="Label" parent="ContenedorUI/CamposVBox/Campo_Fecha" unique_id=1069632085]
+layout_mode = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureButton" type="TextureButton" parent="ContenedorUI/CamposVBox/Campo_Fecha" unique_id=1442617982]
+layout_mode = 2
+size_flags_horizontal = 3
+stretch_mode = 0
+
+[node name="Lbl_Valor" type="Label" parent="ContenedorUI/CamposVBox/Campo_Fecha/TextureButton" unique_id=684814465]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Campo_Proveedor" type="HBoxContainer" parent="ContenedorUI/CamposVBox" unique_id=1781727290]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Lbl_Nombre" type="Label" parent="ContenedorUI/CamposVBox/Campo_Proveedor" unique_id=528329351]
+layout_mode = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureButton" type="TextureButton" parent="ContenedorUI/CamposVBox/Campo_Proveedor" unique_id=1333273364]
+layout_mode = 2
+size_flags_horizontal = 3
+stretch_mode = 0
+
+[node name="Lbl_Valor" type="Label" parent="ContenedorUI/CamposVBox/Campo_Proveedor/TextureButton" unique_id=1429883779]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Campo_Cliente" type="HBoxContainer" parent="ContenedorUI/CamposVBox" unique_id=1635222081]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Lbl_Nombre" type="Label" parent="ContenedorUI/CamposVBox/Campo_Cliente" unique_id=1303567337]
+layout_mode = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureButton" type="TextureButton" parent="ContenedorUI/CamposVBox/Campo_Cliente" unique_id=2018783904]
+layout_mode = 2
+size_flags_horizontal = 3
+stretch_mode = 0
+
+[node name="Lbl_Valor" type="Label" parent="ContenedorUI/CamposVBox/Campo_Cliente/TextureButton" unique_id=1776801899]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Campo_Descripcion" type="HBoxContainer" parent="ContenedorUI/CamposVBox" unique_id=2031248700]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Lbl_Nombre" type="Label" parent="ContenedorUI/CamposVBox/Campo_Descripcion" unique_id=1266762391]
+layout_mode = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureButton" type="TextureButton" parent="ContenedorUI/CamposVBox/Campo_Descripcion" unique_id=325447243]
+layout_mode = 2
+size_flags_horizontal = 3
+stretch_mode = 0
+
+[node name="Lbl_Valor" type="Label" parent="ContenedorUI/CamposVBox/Campo_Descripcion/TextureButton" unique_id=1523763738]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Campo_Base" type="HBoxContainer" parent="ContenedorUI/CamposVBox" unique_id=915449984]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Lbl_Nombre" type="Label" parent="ContenedorUI/CamposVBox/Campo_Base" unique_id=2007362386]
+layout_mode = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureButton" type="TextureButton" parent="ContenedorUI/CamposVBox/Campo_Base" unique_id=912514764]
+layout_mode = 2
+size_flags_horizontal = 3
+stretch_mode = 0
+
+[node name="Lbl_Valor" type="Label" parent="ContenedorUI/CamposVBox/Campo_Base/TextureButton" unique_id=1969521186]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Campo_TipoIVA" type="HBoxContainer" parent="ContenedorUI/CamposVBox" unique_id=2090336747]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Lbl_Nombre" type="Label" parent="ContenedorUI/CamposVBox/Campo_TipoIVA" unique_id=1634991899]
+layout_mode = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureButton" type="TextureButton" parent="ContenedorUI/CamposVBox/Campo_TipoIVA" unique_id=569402522]
+layout_mode = 2
+size_flags_horizontal = 3
+stretch_mode = 0
+
+[node name="Lbl_Valor" type="Label" parent="ContenedorUI/CamposVBox/Campo_TipoIVA/TextureButton" unique_id=282634211]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Campo_Total" type="HBoxContainer" parent="ContenedorUI/CamposVBox" unique_id=264888376]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Lbl_Nombre" type="Label" parent="ContenedorUI/CamposVBox/Campo_Total" unique_id=724965824]
+layout_mode = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureButton" type="TextureButton" parent="ContenedorUI/CamposVBox/Campo_Total" unique_id=1311186643]
+layout_mode = 2
+size_flags_horizontal = 3
+stretch_mode = 0
+
+[node name="Lbl_Valor" type="Label" parent="ContenedorUI/CamposVBox/Campo_Total/TextureButton" unique_id=155367611]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Btn_Validar" type="TextureButton" parent="ContenedorUI" unique_id=765051730]
+layout_mode = 0
+offset_left = 432
+offset_top = 96
+offset_right = 512
+offset_bottom = 176
+texture_normal = ExtResource("3_evsme")
+texture_pressed = ExtResource("4_x57xq")
+texture_hover = ExtResource("5_0kkrv")
+stretch_mode = 4
+
+[node name="Btn_Saltar" type="TextureButton" parent="ContenedorUI" unique_id=1586361518]
+layout_mode = 0
+offset_left = 448
+offset_top = 216
+offset_right = 512
+offset_bottom = 272
+stretch_mode = 4
+
+[node name="ProductoSelector" type="HBoxContainer" parent="ContenedorUI" unique_id=1066664201]
+visible = false
+layout_mode = 0
+offset_left = 160
+offset_top = 320
+offset_right = 480
+offset_bottom = 360
+theme_override_constants/separation = 4
+
+[node name="Lbl_Producto" type="Label" parent="ContenedorUI/ProductoSelector"]
+layout_mode = 2
+text = "Producto: "
+
+[node name="BtnProd_saco" type="TextureButton" parent="ContenedorUI/ProductoSelector"]
+custom_minimum_size = Vector2(72, 28)
+layout_mode = 2
+size_flags_horizontal = 0
+
+[node name="Lbl_Valor" type="Label" parent="ContenedorUI/ProductoSelector/BtnProd_saco"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Saco"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BtnProd_caja" type="TextureButton" parent="ContenedorUI/ProductoSelector"]
+custom_minimum_size = Vector2(72, 28)
+layout_mode = 2
+size_flags_horizontal = 0
+
+[node name="Lbl_Valor" type="Label" parent="ContenedorUI/ProductoSelector/BtnProd_caja"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Caja"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BtnProd_botella" type="TextureButton" parent="ContenedorUI/ProductoSelector"]
+custom_minimum_size = Vector2(72, 28)
+layout_mode = 2
+size_flags_horizontal = 0
+
+[node name="Lbl_Valor" type="Label" parent="ContenedorUI/ProductoSelector/BtnProd_botella"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Botella"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BtnProd_paquetes" type="TextureButton" parent="ContenedorUI/ProductoSelector"]
+custom_minimum_size = Vector2(72, 28)
+layout_mode = 2
+size_flags_horizontal = 0
+
+[node name="Lbl_Valor" type="Label" parent="ContenedorUI/ProductoSelector/BtnProd_paquetes"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Paquetes"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BtnProd_pale" type="TextureButton" parent="ContenedorUI/ProductoSelector"]
+custom_minimum_size = Vector2(72, 28)
+layout_mode = 2
+size_flags_horizontal = 0
+
+[node name="Lbl_Valor" type="Label" parent="ContenedorUI/ProductoSelector/BtnProd_pale"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Pale"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BtnProd_bobina" type="TextureButton" parent="ContenedorUI/ProductoSelector"]
+custom_minimum_size = Vector2(72, 28)
+layout_mode = 2
+size_flags_horizontal = 0
+
+[node name="Lbl_Valor" type="Label" parent="ContenedorUI/ProductoSelector/BtnProd_bobina"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Bobina"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ProgressPanel" type="VBoxContainer" parent="ContenedorUI" unique_id=992339395]
+layout_mode = 0
+offset_left = 376
+offset_top = 312
+offset_right = 640
+offset_bottom = 368
+theme_override_constants/separation = 4
+
+[node name="ProgressBar" type="ProgressBar" parent="ContenedorUI/ProgressPanel" unique_id=846410833]
+custom_minimum_size = Vector2(64, 7)
+layout_mode = 2
+theme_override_font_sizes/font_size = 15
+
+[node name="LblProgressText" type="Label" parent="ContenedorUI/ProgressPanel" unique_id=2125728013]
+layout_mode = 2
+theme_override_font_sizes/font_size = 15
+text = "Progreso: 0 / 0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="LblCorrectOmit" type="Label" parent="ContenedorUI/ProgressPanel" unique_id=125996643]
+layout_mode = 2
+theme_override_font_sizes/font_size = 15
+text = "Correctas: 0  |  Omitidas: 0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BotonSiguiente" type="Button" parent="ContenedorUI" unique_id=720303611]
+layout_mode = 0
+offset_left = 544
+offset_top = 176
+offset_right = 640
+offset_bottom = 208
+
+[node name="FacturaManagerNodo" type="Node" parent="." unique_id=1705707205]

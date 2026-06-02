@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.noop"
+type="PackedDataContainer"
+uid="uid://ccyyhpd2e01cl"
+path="res://.godot/imported/Idle_Up.aseprite-58711f386a9ac86b711867dc20c0f3ec.res"
+
+[deps]
+
+source_file="res://Resources/Personaje/Animations/Idle_Base/Idle_Up.aseprite"
+dest_files=["res://.godot/imported/Idle_Up.aseprite-58711f386a9ac86b711867dc20c0f3ec.res"]
+
+[params]
+

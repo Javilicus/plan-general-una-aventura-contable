@@ -1,0 +1,277 @@
+[gd_scene format=3 uid="uid://yhs738wu15dq"]
+
+[ext_resource type="Script" uid="uid://dpdi388avjn8o" path="res://scripts/Nominas.gd" id="1"]
+
+[node name="Nominas" type="Control" unique_id=1366679573]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="MainMargin" type="VBoxContainer" parent="." unique_id=109940356]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4
+offset_top = 4
+offset_right = -4
+offset_bottom = -4
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 4
+
+[node name="PanelFactura" type="Panel" parent="MainMargin" unique_id=91119107]
+custom_minimum_size = Vector2(0, 28)
+layout_mode = 2
+size_flags_vertical = 0
+
+[node name="VBox" type="VBoxContainer" parent="MainMargin/PanelFactura" unique_id=695928725]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 1
+
+[node name="LabelInfo" type="Label" parent="MainMargin/PanelFactura/VBox" unique_id=521201693]
+mouse_filter = 2
+layout_mode = 2
+size_flags_horizontal = 3
+text = "NPC: --"
+[node name="LabelConcepto" type="Label" parent="MainMargin/PanelFactura/VBox" unique_id=1040011985]
+mouse_filter = 2
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Concepto: --"
+[node name="LabelBase" type="Label" parent="MainMargin/PanelFactura/VBox" unique_id=1842345398]
+mouse_filter = 2
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Base: --"
+
+[node name="PanelNomina" type="Panel" parent="MainMargin" unique_id=468409983]
+custom_minimum_size = Vector2(0, 60)
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="VBoxNomina" type="VBoxContainer" parent="MainMargin/PanelNomina" unique_id=1122334455]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 3
+
+[node name="LabelTitulo" type="Label" parent="MainMargin/PanelNomina/VBoxNomina" unique_id=2060042496]
+mouse_filter = 2
+layout_mode = 2
+size_flags_horizontal = 3
+text = "NOMINA"
+
+[node name="Grid" type="VBoxContainer" parent="MainMargin/PanelNomina/VBoxNomina" unique_id=1657383961]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 4
+
+[node name="PanelTotales" type="Panel" parent="MainMargin/PanelNomina/VBoxNomina" unique_id=9988776655]
+custom_minimum_size = Vector2(0, 4)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 0
+
+[node name="GridTotales" type="GridContainer" parent="MainMargin/PanelNomina/VBoxNomina/PanelTotales" unique_id=9988776656]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+columns = 2
+theme_override_constants/h_separation = 8
+theme_override_constants/v_separation = 1
+
+[node name="LblBrutoLabel" type="Label" parent="MainMargin/PanelNomina/VBoxNomina/PanelTotales/GridTotales"]
+mouse_filter = 2
+layout_mode = 2
+text = "Bruto Parcial:"
+theme_override_font_sizes/font_size = 9
+
+[node name="LblBrutoValor" type="Label" parent="MainMargin/PanelNomina/VBoxNomina/PanelTotales/GridTotales"]
+mouse_filter = 2
+layout_mode = 2
+horizontal_alignment = 2
+text = "0€"
+theme_override_font_sizes/font_size = 9
+
+[node name="LblBaseCotLabel" type="Label" parent="MainMargin/PanelNomina/VBoxNomina/PanelTotales/GridTotales"]
+mouse_filter = 2
+layout_mode = 2
+text = "Base Cotización:"
+theme_override_font_sizes/font_size = 9
+
+[node name="LblBaseCotValor" type="Label" parent="MainMargin/PanelNomina/VBoxNomina/PanelTotales/GridTotales"]
+mouse_filter = 2
+layout_mode = 2
+horizontal_alignment = 2
+text = "0€"
+theme_override_font_sizes/font_size = 9
+
+[node name="LblBaseIrpfLabel" type="Label" parent="MainMargin/PanelNomina/VBoxNomina/PanelTotales/GridTotales"]
+mouse_filter = 2
+layout_mode = 2
+text = "Base IRPF:"
+theme_override_font_sizes/font_size = 9
+
+[node name="LblBaseIrpfValor" type="Label" parent="MainMargin/PanelNomina/VBoxNomina/PanelTotales/GridTotales"]
+mouse_filter = 2
+layout_mode = 2
+horizontal_alignment = 2
+text = "0€"
+theme_override_font_sizes/font_size = 9
+
+[node name="LblIrpfLabel" type="Label" parent="MainMargin/PanelNomina/VBoxNomina/PanelTotales/GridTotales"]
+mouse_filter = 2
+layout_mode = 2
+text = "IRPF:"
+theme_override_font_sizes/font_size = 9
+
+[node name="LblIrpfValor" type="Label" parent="MainMargin/PanelNomina/VBoxNomina/PanelTotales/GridTotales"]
+mouse_filter = 2
+layout_mode = 2
+horizontal_alignment = 2
+text = "0€"
+theme_override_font_sizes/font_size = 9
+
+[node name="LblDeduccLabel" type="Label" parent="MainMargin/PanelNomina/VBoxNomina/PanelTotales/GridTotales"]
+mouse_filter = 2
+layout_mode = 2
+text = "Deducciones Totales:"
+theme_override_font_sizes/font_size = 9
+
+[node name="LblDeduccValor" type="Label" parent="MainMargin/PanelNomina/VBoxNomina/PanelTotales/GridTotales"]
+mouse_filter = 2
+layout_mode = 2
+horizontal_alignment = 2
+text = "0€"
+theme_override_font_sizes/font_size = 9
+
+[node name="LblLiquidoLabel" type="Label" parent="MainMargin/PanelNomina/VBoxNomina/PanelTotales/GridTotales"]
+mouse_filter = 2
+layout_mode = 2
+text = "Líquido a Pagar:"
+theme_override_font_sizes/font_size = 9
+
+[node name="LblLiquidoValor" type="Label" parent="MainMargin/PanelNomina/VBoxNomina/PanelTotales/GridTotales"]
+mouse_filter = 2
+layout_mode = 2
+horizontal_alignment = 2
+text = "0€"
+theme_override_font_sizes/font_size = 9
+
+[node name="LblCosteLabel" type="Label" parent="MainMargin/PanelNomina/VBoxNomina/PanelTotales/GridTotales"]
+mouse_filter = 2
+layout_mode = 2
+text = "Coste Empresa:"
+theme_override_font_sizes/font_size = 9
+
+[node name="LblCosteValor" type="Label" parent="MainMargin/PanelNomina/VBoxNomina/PanelTotales/GridTotales"]
+mouse_filter = 2
+layout_mode = 2
+horizontal_alignment = 2
+text = "0€"
+theme_override_font_sizes/font_size = 9
+
+[node name="HBoxInferior" type="HBoxContainer" parent="MainMargin/PanelNomina" unique_id=1089746336]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 8
+
+[node name="LabelTipo" type="Label" parent="MainMargin/PanelNomina/HBoxInferior" unique_id=226456686]
+mouse_filter = 2
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Tipo: --"
+[node name="BtnValidar" type="TextureButton" parent="MainMargin/PanelNomina/HBoxInferior" unique_id=2016140451]
+custom_minimum_size = Vector2(56, 13)
+layout_mode = 2
+size_flags_horizontal = 2
+
+[node name="Lbl_Valor" type="Label" parent="MainMargin/PanelNomina/HBoxInferior/BtnValidar" unique_id=9988776643]
+mouse_filter = 2
+layout_mode = 1
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+text = "Validar"
+
+[node name="FeedbackLabel" type="Label" parent="MainMargin" unique_id=1620702578]
+mouse_filter = 2
+custom_minimum_size = Vector2(0, 8)
+layout_mode = 2
+size_flags_vertical = 0
+text = "Cargando nominas..."
+
+[node name="PanelExcepciones" type="Panel" parent="MainMargin" unique_id=253483266]
+custom_minimum_size = Vector2(0, 2)
+layout_mode = 2
+size_flags_vertical = 0
+
+[node name="ContenedorUi" type="Control" parent="." unique_id=582478418]
+layout_mode = 1
+anchor_right = 1
+anchor_bottom = 1.0
+offset_right = -1
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="BotonSiguiente" type="TextureButton" parent="ContenedorUi" unique_id=907707158]
+layout_mode = 0
+offset_left = 336
+offset_top = 232
+offset_right = 384
+offset_bottom = 248
+
+[node name="Lbl_SiguienteTexto" type="Label" parent="ContenedorUi/BotonSiguiente" unique_id=9988776644]
+mouse_filter = 2
+layout_mode = 1
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+text = "Siguiente ->"
+
+[node name="BotonSaltar" type="TextureButton" parent="ContenedorUi"]
+layout_mode = 0
+offset_left = 480
+offset_top = 232
+offset_right = 600
+offset_bottom = 248
+
+[node name="Lbl_SaltarTexto" type="Label" parent="ContenedorUi/BotonSaltar"]
+mouse_filter = 2
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Saltar minijuego ->"
+horizontal_alignment = 1
+vertical_alignment = 1

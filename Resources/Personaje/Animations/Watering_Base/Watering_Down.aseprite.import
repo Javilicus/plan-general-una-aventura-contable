@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.noop"
+type="PackedDataContainer"
+uid="uid://bs32wdoxlrauf"
+path="res://.godot/imported/Watering_Down.aseprite-7372e541e6789b63cf7afd9849aa413f.res"
+
+[deps]
+
+source_file="res://Resources/Personaje/Animations/Watering_Base/Watering_Down.aseprite"
+dest_files=["res://.godot/imported/Watering_Down.aseprite-7372e541e6789b63cf7afd9849aa413f.res"]
+
+[params]
+

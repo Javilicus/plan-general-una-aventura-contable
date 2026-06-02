@@ -1,0 +1,121 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/NPCClient.gd" id="1"]
+[ext_resource type="Texture2D" path="res://Resources/Personaje/Animations/Idle_Base/Idle_Down-Sheet.png" id="2"]
+[ext_resource type="Script" path="res://scripts/DoorTrigger.gd" id="3"]
+[ext_resource type="Script" path="res://scripts/DecoracionLoader.gd" id="deco_loader"]
+[ext_resource type="PackedScene" path="res://scenes/UI/FreeRoamUI.tscn" id="free_ui"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e4mdy"]
+atlas = ExtResource("2")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cp46y"]
+atlas = ExtResource("2")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0q201"]
+atlas = ExtResource("2")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l10yj"]
+atlas = ExtResource("2")
+region = Rect2(192, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_4ps4d"]
+animations = [{
+"frames": [{
+"duration": 3.71,
+"texture": SubResource("AtlasTexture_e4mdy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cp46y")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0q201")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_l10yj")
+}],
+"loop": true,
+"name": &"Idle",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_npc"]
+size = Vector2(72, 92)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_door"]
+size = Vector2(48, 48)
+
+[sub_resource type="TileSet" id="TileSet_business"]
+tile_size = Vector2i(48, 48)
+physics_layer_0/collision_layer = 1
+
+[node name="RestauranteJapones" type="Node2D"]
+
+[node name="NPCClient" type="Node2D" parent="."]
+script = ExtResource("1")
+npc_id = "laura"
+npc_name = "Laura"
+business_name = "Restaurante Japonés"
+week_required = 9
+unlock_price = 0
+invoices_extra = 0
+employees = ["Takeshi", "Yuki"]
+pack_name = "RestauranteJapones"
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="NPCClient"]
+sprite_frames = SubResource("SpriteFrames_4ps4d")
+animation = &"Idle"
+
+[node name="Area2D" type="Area2D" parent="NPCClient"]
+collision_mask = 3
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="NPCClient/Area2D"]
+position = Vector2(2, 4)
+shape = SubResource("RectangleShape2D_npc")
+
+[node name="InteractLabel" type="Label" parent="NPCClient"]
+visible = false
+offset_top = -48.0
+offset_bottom = -48.0
+text = "Pulsa [Espacio]"
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="NPCClient"]
+
+[node name="Decoracion" type="Node2D" parent="." script = ExtResource("deco_loader")]
+
+[node name="Mobiliario" type="Node2D" parent="Decoracion"]
+
+[node name="Objetos" type="Node2D" parent="Decoracion"]
+[node name="Pared" type="Node2D" parent="Decoracion"]
+
+[node name="TimeMapLayer" type="Node2D" parent="."]
+
+[node name="Suelo" type="TileMapLayer" parent="TimeMapLayer"]
+tile_set = SubResource("TileSet_business")
+
+[node name="Paredes" type="TileMapLayer" parent="TimeMapLayer"]
+z_index = 1
+tile_set = SubResource("TileSet_business")
+
+[node name="PlayerSpawn" type="Marker2D" parent="."]
+position = Vector2(144, 480)
+
+[node name="PuertaSalida" type="Area2D" parent="."]
+script = ExtResource("3")
+target_scene = "res://scenes/Main.tscn"
+spawn_point = "PlayerSpawnExit"
+prompt_text = "Salir del restaurante"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PuertaSalida"]
+position = Vector2(144, 528)
+shape = SubResource("RectangleShape2D_door")
+
+[node name="InteractLabel" type="Label" parent="PuertaSalida"]
+visible = false
+offset_bottom = -24.0
+text = "Pulsa [Espacio] Salir"
+
+[node name="FreeRoamUI" parent="." instance=ExtResource("free_ui")]

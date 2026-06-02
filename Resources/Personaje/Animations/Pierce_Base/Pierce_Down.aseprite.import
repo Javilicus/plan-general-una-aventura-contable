@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.noop"
+type="PackedDataContainer"
+uid="uid://1o6x0c8v1i5s"
+path="res://.godot/imported/Pierce_Down.aseprite-6ecf0f027aec0ca9ecf7dd2f52a4dc59.res"
+
+[deps]
+
+source_file="res://Resources/Personaje/Animations/Pierce_Base/Pierce_Down.aseprite"
+dest_files=["res://.godot/imported/Pierce_Down.aseprite-6ecf0f027aec0ca9ecf7dd2f52a4dc59.res"]
+
+[params]
+

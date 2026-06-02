@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.noop"
+type="PackedDataContainer"
+uid="uid://dd35gfw2pqdl3"
+path="res://.godot/imported/Slice_Side.aseprite-faea62b3eee1dc5b0c579a9e1dc7e324.res"
+
+[deps]
+
+source_file="res://Resources/Personaje/Animations/Slice_Base/Slice_Side.aseprite"
+dest_files=["res://.godot/imported/Slice_Side.aseprite-faea62b3eee1dc5b0c579a9e1dc7e324.res"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.noop"
+type="PackedDataContainer"
+uid="uid://bugrgrnalmpk3"
+path="res://.godot/imported/Death_Up.aseprite-1314d91269a32c06c472b501eab9e3c4.res"
+
+[deps]
+
+source_file="res://Resources/Personaje/Animations/Death_Base/Death_Up.aseprite"
+dest_files=["res://.godot/imported/Death_Up.aseprite-1314d91269a32c06c472b501eab9e3c4.res"]
+
+[params]
+

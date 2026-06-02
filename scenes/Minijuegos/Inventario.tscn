@@ -1,0 +1,560 @@
+[gd_scene format=3 uid="uid://ct4kc5tlyv2w8"]
+
+[ext_resource type="Script" uid="uid://c164t55tx43k2" path="res://scripts/Inventario.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://b73l2ecnf6awm" path="res://Resources/UI/Sueltos/tile_r01_c35.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://djsv2856kfd3k" path="res://Resources/UI/Sueltos/tile_r01_c36.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://8461fgnt0qj6" path="res://Resources/UI/Sueltos/tile_r01_c37.png" id="4"]
+
+[node name="Inventario" type="Control" unique_id=1676392230]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+panel_bg_left = ExtResource("2")
+panel_bg_center = ExtResource("3")
+panel_bg_right = ExtResource("4")
+
+[node name="MainMargin" type="VBoxContainer" parent="." unique_id=1356457043]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1
+anchor_bottom = 1
+offset_right = 0
+offset_bottom = -9
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 3
+
+[node name="PanelFactura" type="Panel" parent="MainMargin" unique_id=1549161061]
+custom_minimum_size = Vector2(0, 24)
+layout_mode = 2
+size_flags_vertical = 0
+
+[node name="FacturaGrid" type="VBoxContainer" parent="MainMargin/PanelFactura" unique_id=1394148194]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme_override_constants/separation = 1
+
+[node name="HBoxRow1" type="HBoxContainer" parent="MainMargin/PanelFactura/FacturaGrid" unique_id=1893646801]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="LabelFacturaId" type="Label" parent="MainMargin/PanelFactura/FacturaGrid/HBoxRow1" unique_id=1127367686]
+mouse_filter = 2
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Factura: --"
+[node name="LabelFacturaInfo" type="Label" parent="MainMargin/PanelFactura/FacturaGrid/HBoxRow1" unique_id=1339814042]
+mouse_filter = 2
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Proveedor: -- | Fecha: --"
+horizontal_alignment = 2
+[node name="LabelFacturaConcepto" type="Label" parent="MainMargin/PanelFactura/FacturaGrid" unique_id=1309839196]
+mouse_filter = 2
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Concepto: --"
+[node name="HBoxRow2" type="HBoxContainer" parent="MainMargin/PanelFactura/FacturaGrid" unique_id=888933327]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="LabelImportes" type="Label" parent="MainMargin/PanelFactura/FacturaGrid/HBoxRow2" unique_id=631966413]
+mouse_filter = 2
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Base: --"
+[node name="LabelProducto" type="Label" parent="MainMargin/PanelFactura/FacturaGrid/HBoxRow2" unique_id=1536742699]
+mouse_filter = 2
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Producto: --"
+[node name="LabelCantidad" type="Label" parent="MainMargin/PanelFactura/FacturaGrid/HBoxRow2" unique_id=431092911]
+mouse_filter = 2
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Cantidad: --"
+horizontal_alignment = 2
+[node name="PanelProductosBG" type="Panel" parent="MainMargin" unique_id=12080243]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="ProductosVBox" type="VBoxContainer" parent="MainMargin/PanelProductosBG" unique_id=1862764375]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme_override_constants/separation = 2
+
+[node name="GridHeader" type="Label" parent="MainMargin/PanelProductosBG/ProductosVBox" unique_id=2027754609]
+mouse_filter = 2
+custom_minimum_size = Vector2(0, 6)
+layout_mode = 2
+size_flags_vertical = 0
+text = "INVENTARIO"
+[node name="ProductosContainer" type="VBoxContainer" parent="MainMargin/PanelProductosBG/ProductosVBox" unique_id=496509683]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 2
+
+[node name="Row_0" type="Panel" parent="MainMargin/PanelProductosBG/ProductosVBox/ProductosContainer" unique_id=611904036]
+custom_minimum_size = Vector2(0, 9)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 0
+
+[node name="HBox" type="HBoxContainer" parent="MainMargin/PanelProductosBG/ProductosVBox/ProductosContainer/Row_0" unique_id=60717199]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+size_flags_horizontal = 3
+size_flags_vertical = 0
+
+[node name="LabelName" type="Label" parent="MainMargin/PanelProductosBG/ProductosVBox/ProductosContainer/Row_0/HBox" unique_id=79259878]
+mouse_filter = 2
+custom_minimum_size = Vector2(24, 7)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Saco"
+[node name="BtnMenos" type="TextureButton" parent="MainMargin/PanelProductosBG/ProductosVBox/ProductosContainer/Row_0/HBox" unique_id=995049695]
+custom_minimum_size = Vector2(12, 8)
+layout_mode = 2
+size_flags_horizontal = 0
+disabled = true
+
+
+[node name="Lbl_Valor" type="Label" parent="MainMargin/PanelProductosBG/ProductosVBox/ProductosContainer/Row_0/HBox/BtnMenos"]
+mouse_filter = 2
+layout_mode = 1
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+text = "-"
+[node name="LabelStock" type="Label" parent="MainMargin/PanelProductosBG/ProductosVBox/ProductosContainer/Row_0/HBox" unique_id=1792884370]
+mouse_filter = 2
+custom_minimum_size = Vector2(13, 7)
+layout_mode = 2
+size_flags_horizontal = 0
+text = "0"
+horizontal_alignment = 1
+[node name="BtnMas" type="TextureButton" parent="MainMargin/PanelProductosBG/ProductosVBox/ProductosContainer/Row_0/HBox" unique_id=119611974]
+custom_minimum_size = Vector2(12, 8)
+layout_mode = 2
+size_flags_horizontal = 0
+disabled = true
+
+
+[node name="Lbl_Valor" type="Label" parent="MainMargin/PanelProductosBG/ProductosVBox/ProductosContainer/Row_0/HBox/BtnMas"]
+mouse_filter = 2
+layout_mode = 1
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+text = "+"
+[node name="Row_1" type="Panel" parent="MainMargin/PanelProductosBG/ProductosVBox/ProductosContainer" unique_id=822536282]
+custom_minimum_size = Vector2(0, 9)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 0
+
+[node name="HBox" type="HBoxContainer" parent="MainMargin/PanelProductosBG/ProductosVBox/ProductosContainer/Row_1" unique_id=1865622981]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+size_flags_horizontal = 3
+size_flags_vertical = 0
+
+[node name="LabelName" type="Label" parent="MainMargin/PanelProductosBG/ProductosVBox/ProductosContainer/Row_1/HBox" unique_id=1015587032]
+mouse_filter = 2
+custom_minimum_size = Vector2(24, 7)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Caja"
+[node name="BtnMenos" type="TextureButton" parent="MainMargin/PanelProductosBG/ProductosVBox/ProductosContainer/Row_1/HBox" unique_id=505464213]
+custom_minimum_size = Vector2(12, 8)
+layout_mode = 2
+size_flags_horizontal = 0
+disabled = true
+
+
+[node name="Lbl_Valor" type="Label" parent="MainMargin/PanelProductosBG/ProductosVBox/ProductosContainer/Row_1/HBox/BtnMenos"]
+mouse_filter = 2
+layout_mode = 1
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+text = "-"
+[node name="LabelStock" type="Label" parent="MainMargin/PanelProductosBG/ProductosVBox/ProductosContainer/Row_1/HBox" unique_id=1868626768]
+mouse_filter = 2
+custom_minimum_size = Vector2(13, 7)
+layout_mode = 2
+size_flags_horizontal = 0
+text = "0"
+horizontal_alignment = 1
+[node name="BtnMas" type="TextureButton" parent="MainMargin/PanelProductosBG/ProductosVBox/ProductosContainer/Row_1/HBox" unique_id=2092427627]
+custom_minimum_size = Vector2(12, 8)
+layout_mode = 2
+size_flags_horizontal = 0
+disabled = true
+
+
+[node name="Lbl_Valor" type="Label" parent="MainMargin/PanelProductosBG/ProductosVBox/ProductosContainer/Row_1/HBox/BtnMas"]
+mouse_filter = 2
+layout_mode = 1
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+text = "+"
+[node name="Row_2" type="Panel" parent="MainMargin/PanelProductosBG/ProductosVBox/ProductosContainer" unique_id=1120855004]
+custom_minimum_size = Vector2(0, 9)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 0
+
+[node name="HBox" type="HBoxContainer" parent="MainMargin/PanelProductosBG/ProductosVBox/ProductosContainer/Row_2" unique_id=942095137]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+size_flags_horizontal = 3
+size_flags_vertical = 0
+
+[node name="LabelName" type="Label" parent="MainMargin/PanelProductosBG/ProductosVBox/ProductosContainer/Row_2/HBox" unique_id=1479551466]
+mouse_filter = 2
+custom_minimum_size = Vector2(24, 7)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Botella"
+[node name="BtnMenos" type="TextureButton" parent="MainMargin/PanelProductosBG/ProductosVBox/ProductosContainer/Row_2/HBox" unique_id=1868954585]
+custom_minimum_size = Vector2(12, 8)
+layout_mode = 2
+size_flags_horizontal = 0
+disabled = true
+
+
+[node name="Lbl_Valor" type="Label" parent="MainMargin/PanelProductosBG/ProductosVBox/ProductosContainer/Row_2/HBox/BtnMenos"]
+mouse_filter = 2
+layout_mode = 1
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+text = "-"
+[node name="LabelStock" type="Label" parent="MainMargin/PanelProductosBG/ProductosVBox/ProductosContainer/Row_2/HBox" unique_id=466316889]
+mouse_filter = 2
+custom_minimum_size = Vector2(13, 7)
+layout_mode = 2
+size_flags_horizontal = 0
+text = "0"
+horizontal_alignment = 1
+[node name="BtnMas" type="TextureButton" parent="MainMargin/PanelProductosBG/ProductosVBox/ProductosContainer/Row_2/HBox" unique_id=682302290]
+custom_minimum_size = Vector2(12, 8)
+layout_mode = 2
+size_flags_horizontal = 0
+disabled = true
+
+
+[node name="Lbl_Valor" type="Label" parent="MainMargin/PanelProductosBG/ProductosVBox/ProductosContainer/Row_2/HBox/BtnMas"]
+mouse_filter = 2
+layout_mode = 1
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+text = "+"
+[node name="Row_3" type="Panel" parent="MainMargin/PanelProductosBG/ProductosVBox/ProductosContainer" unique_id=513423103]
+custom_minimum_size = Vector2(0, 9)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 0
+
+[node name="HBox" type="HBoxContainer" parent="MainMargin/PanelProductosBG/ProductosVBox/ProductosContainer/Row_3" unique_id=628978195]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+size_flags_horizontal = 3
+size_flags_vertical = 0
+
+[node name="LabelName" type="Label" parent="MainMargin/PanelProductosBG/ProductosVBox/ProductosContainer/Row_3/HBox" unique_id=120380574]
+mouse_filter = 2
+custom_minimum_size = Vector2(24, 7)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Paquetes"
+[node name="BtnMenos" type="TextureButton" parent="MainMargin/PanelProductosBG/ProductosVBox/ProductosContainer/Row_3/HBox" unique_id=298015876]
+custom_minimum_size = Vector2(12, 8)
+layout_mode = 2
+size_flags_horizontal = 0
+disabled = true
+
+
+[node name="Lbl_Valor" type="Label" parent="MainMargin/PanelProductosBG/ProductosVBox/ProductosContainer/Row_3/HBox/BtnMenos"]
+mouse_filter = 2
+layout_mode = 1
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+text = "-"
+[node name="LabelStock" type="Label" parent="MainMargin/PanelProductosBG/ProductosVBox/ProductosContainer/Row_3/HBox" unique_id=558448731]
+mouse_filter = 2
+custom_minimum_size = Vector2(13, 7)
+layout_mode = 2
+size_flags_horizontal = 0
+text = "0"
+horizontal_alignment = 1
+[node name="BtnMas" type="TextureButton" parent="MainMargin/PanelProductosBG/ProductosVBox/ProductosContainer/Row_3/HBox" unique_id=985801007]
+custom_minimum_size = Vector2(12, 8)
+layout_mode = 2
+size_flags_horizontal = 0
+disabled = true
+
+
+[node name="Lbl_Valor" type="Label" parent="MainMargin/PanelProductosBG/ProductosVBox/ProductosContainer/Row_3/HBox/BtnMas"]
+mouse_filter = 2
+layout_mode = 1
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+text = "+"
+[node name="Row_4" type="Panel" parent="MainMargin/PanelProductosBG/ProductosVBox/ProductosContainer" unique_id=1363638293]
+custom_minimum_size = Vector2(0, 9)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 0
+
+[node name="HBox" type="HBoxContainer" parent="MainMargin/PanelProductosBG/ProductosVBox/ProductosContainer/Row_4" unique_id=60940730]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+size_flags_horizontal = 3
+size_flags_vertical = 0
+
+[node name="LabelName" type="Label" parent="MainMargin/PanelProductosBG/ProductosVBox/ProductosContainer/Row_4/HBox" unique_id=1990782722]
+mouse_filter = 2
+custom_minimum_size = Vector2(24, 7)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Pale"
+[node name="BtnMenos" type="TextureButton" parent="MainMargin/PanelProductosBG/ProductosVBox/ProductosContainer/Row_4/HBox" unique_id=1923852328]
+custom_minimum_size = Vector2(12, 8)
+layout_mode = 2
+size_flags_horizontal = 0
+disabled = true
+
+
+[node name="Lbl_Valor" type="Label" parent="MainMargin/PanelProductosBG/ProductosVBox/ProductosContainer/Row_4/HBox/BtnMenos"]
+mouse_filter = 2
+layout_mode = 1
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+text = "-"
+[node name="LabelStock" type="Label" parent="MainMargin/PanelProductosBG/ProductosVBox/ProductosContainer/Row_4/HBox" unique_id=393402478]
+mouse_filter = 2
+custom_minimum_size = Vector2(13, 7)
+layout_mode = 2
+size_flags_horizontal = 0
+text = "0"
+horizontal_alignment = 1
+[node name="BtnMas" type="TextureButton" parent="MainMargin/PanelProductosBG/ProductosVBox/ProductosContainer/Row_4/HBox" unique_id=679012386]
+custom_minimum_size = Vector2(12, 8)
+layout_mode = 2
+size_flags_horizontal = 0
+disabled = true
+
+
+[node name="Lbl_Valor" type="Label" parent="MainMargin/PanelProductosBG/ProductosVBox/ProductosContainer/Row_4/HBox/BtnMas"]
+mouse_filter = 2
+layout_mode = 1
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+text = "+"
+[node name="Row_5" type="Panel" parent="MainMargin/PanelProductosBG/ProductosVBox/ProductosContainer" unique_id=1751814146]
+custom_minimum_size = Vector2(0, 9)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 0
+
+[node name="HBox" type="HBoxContainer" parent="MainMargin/PanelProductosBG/ProductosVBox/ProductosContainer/Row_5" unique_id=800619027]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+size_flags_horizontal = 3
+size_flags_vertical = 0
+
+[node name="LabelName" type="Label" parent="MainMargin/PanelProductosBG/ProductosVBox/ProductosContainer/Row_5/HBox" unique_id=1090596960]
+mouse_filter = 2
+custom_minimum_size = Vector2(24, 7)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Bobina"
+[node name="BtnMenos" type="TextureButton" parent="MainMargin/PanelProductosBG/ProductosVBox/ProductosContainer/Row_5/HBox" unique_id=49058903]
+custom_minimum_size = Vector2(12, 8)
+layout_mode = 2
+size_flags_horizontal = 0
+disabled = true
+
+
+[node name="Lbl_Valor" type="Label" parent="MainMargin/PanelProductosBG/ProductosVBox/ProductosContainer/Row_5/HBox/BtnMenos"]
+mouse_filter = 2
+layout_mode = 1
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+text = "-"
+[node name="LabelStock" type="Label" parent="MainMargin/PanelProductosBG/ProductosVBox/ProductosContainer/Row_5/HBox" unique_id=1089335790]
+mouse_filter = 2
+custom_minimum_size = Vector2(13, 7)
+layout_mode = 2
+size_flags_horizontal = 0
+text = "0"
+horizontal_alignment = 1
+[node name="BtnMas" type="TextureButton" parent="MainMargin/PanelProductosBG/ProductosVBox/ProductosContainer/Row_5/HBox" unique_id=790067539]
+custom_minimum_size = Vector2(12, 8)
+layout_mode = 2
+size_flags_horizontal = 0
+disabled = true
+
+
+[node name="Lbl_Valor" type="Label" parent="MainMargin/PanelProductosBG/ProductosVBox/ProductosContainer/Row_5/HBox/BtnMas"]
+mouse_filter = 2
+layout_mode = 1
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+text = "+"
+[node name="FeedbackLabel" type="Label" parent="MainMargin" unique_id=2114402911]
+mouse_filter = 2
+custom_minimum_size = Vector2(0, 6)
+layout_mode = 2
+size_flags_vertical = 0
+text = "Cargando facturas..."
+[node name="ContenedorUi" type="Control" parent="." unique_id=632842924]
+layout_mode = 1
+anchors_preset = 12
+anchor_left = 0.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 3
+offset_top = -23
+offset_right = -3
+offset_bottom = -3
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="BotonValidar" type="TextureButton" parent="ContenedorUi" unique_id=1288860709]
+layout_mode = 1
+anchors_preset = 2
+anchor_left = 0.0
+anchor_top = 1.0
+anchor_right = 0.0
+anchor_bottom = 1.0
+offset_left = 3
+offset_top = -16
+offset_right = 72
+offset_bottom = -3
+custom_minimum_size = Vector2(64, 13)
+
+
+[node name="Lbl_Valor" type="Label" parent="ContenedorUi/BotonValidar"]
+mouse_filter = 2
+layout_mode = 1
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+text = "Validar inventario"
+[node name="BotonSiguiente" type="TextureButton" parent="ContenedorUi" unique_id=294456223]
+layout_mode = 1
+anchors_preset = 4
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -72
+offset_top = -16
+offset_right = -3
+offset_bottom = -3
+custom_minimum_size = Vector2(64, 13)
+
+
+[node name="Lbl_SiguienteTexto" type="Label" parent="ContenedorUi/BotonSiguiente"]
+mouse_filter = 2
+layout_mode = 1
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+text = "Siguiente →"

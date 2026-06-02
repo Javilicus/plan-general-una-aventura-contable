@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.noop"
+type="PackedDataContainer"
+uid="uid://nbep5yvlfyta"
+path="res://.godot/imported/Crush_Side.aseprite-0e66567dc41032290b09583891290e32.res"
+
+[deps]
+
+source_file="res://Resources/Personaje/Animations/Crush_Base/Crush_Side.aseprite"
+dest_files=["res://.godot/imported/Crush_Side.aseprite-0e66567dc41032290b09583891290e32.res"]
+
+[params]
+

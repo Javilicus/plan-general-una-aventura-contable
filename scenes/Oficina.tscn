@@ -1,0 +1,118 @@
+[gd_scene format=4 uid="uid://dc2mi6l46xvqw"]
+
+[ext_resource type="Script" uid="uid://bvnglif2ay470" path="res://scripts/triggers/AreaTriggerRecepcionFactura.gd" id="2_br1od"]
+[ext_resource type="Script" uid="uid://vo646kkfr0uf" path="res://scenes/SleepTrigger.gd" id="3_gqhu6"]
+[ext_resource type="Script" path="res://scripts/DoorTrigger.gd" id="6_door"]
+[ext_resource type="Script" path="res://scripts/TelefonoTrigger.gd" id="6_phone"]
+[ext_resource type="Script" path="res://scripts/DecoracionLoader.gd" id="deco_loader"]
+[ext_resource type="PackedScene" path="res://scenes/UI/FreeRoamUI.tscn" id="7_freeroam"]
+
+
+[sub_resource type="TileSet" id="TileSet_8m2gm"]
+tile_size = Vector2i(48, 48)
+physics_layer_0/collision_layer = 1
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_02akc"]
+radius = 148.0
+height = 316.0
+
+[sub_resource type="RectangleShape2D" id="RectShape_salida"]
+size = Vector2(64, 64)
+
+[sub_resource type="RectangleShape2D" id="RectShape_phone"]
+size = Vector2(48, 48)
+
+[node name="Office" type="Node2D" unique_id=291916469]
+
+[node name="TimeMapLayer" type="Node2D" parent="." unique_id=1316122050]
+
+[node name="Suelo" type="TileMapLayer" parent="TimeMapLayer" unique_id=1448633161]
+tile_map_data = PackedByteArray()
+tile_set = SubResource("TileSet_8m2gm")
+
+[node name="Edificios" type="TileMapLayer" parent="TimeMapLayer" unique_id=545449252]
+z_index = 1
+tile_map_data = PackedByteArray()
+tile_set = SubResource("TileSet_8m2gm")
+
+[node name="Mobiliario" type="TileMapLayer" parent="TimeMapLayer" unique_id=1597350042]
+z_index = 2
+tile_map_data = PackedByteArray()
+tile_set = SubResource("TileSet_8m2gm")
+
+[node name="Objetos" type="TileMapLayer" parent="TimeMapLayer" unique_id=549445285]
+z_index = 3
+tile_map_data = PackedByteArray()
+tile_set = SubResource("TileSet_8m2gm")
+
+[node name="AreaRecepcionFactura" type="Area2D" parent="." unique_id=636052550]
+script = ExtResource("2_br1od")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AreaRecepcionFactura" unique_id=1930340684]
+position = Vector2(144, 96)
+shape = SubResource("CapsuleShape2D_02akc")
+
+[node name="AreaSleepColision" type="Area2D" parent="." unique_id=1704629989]
+script = ExtResource("3_gqhu6")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AreaSleepColision" unique_id=1749629836]
+position = Vector2(816, 528)
+shape = SubResource("CapsuleShape2D_02akc")
+
+[node name="Decoracion" type="Node2D" parent="." unique_id=934911847 script = ExtResource("deco_loader")]
+
+[node name="Mobiliario" type="Node2D" parent="Decoracion"]
+
+[node name="Objetos" type="Node2D" parent="Decoracion"]
+[node name="Pared" type="Node2D" parent="Decoracion"]
+
+[node name="PlayerSpawn" type="Marker2D" parent="."]
+position = Vector2(240, 528)
+
+[node name="PuertaSalida" type="Area2D" parent="."]
+script = ExtResource("6_door")
+target_scene = "res://scenes/Main.tscn"
+spawn_point = "PlayerSpawnExit"
+prompt_text = "Salir de la oficina"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PuertaSalida"]
+position = Vector2(240, 528)
+shape = SubResource("RectShape_salida")
+
+[node name="InteractLabel" type="Label" parent="PuertaSalida"]
+visible = false
+offset_left = -100.0
+offset_top = -40.0
+offset_right = 100.0
+offset_bottom = -20.0
+horizontal_alignment = 1
+
+[node name="TelefonoTrigger" type="Area2D" parent="."]
+script = ExtResource("6_phone")
+
+[node name="PhoneSprite" type="Label" parent="TelefonoTrigger"]
+offset_left = -24.0
+offset_top = -20.0
+offset_right = 24.0
+offset_bottom = 20.0
+text = "📞"
+horizontal_alignment = 1
+vertical_alignment = 1
+theme_override_font_sizes/font_size = 24
+mouse_filter = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="TelefonoTrigger"]
+position = Vector2(480, 360)
+shape = SubResource("RectShape_phone")
+
+[node name="InteractLabel" type="Label" parent="TelefonoTrigger"]
+visible = false
+offset_left = -100.0
+offset_top = -40.0
+offset_right = 100.0
+offset_bottom = -20.0
+horizontal_alignment = 1
+
+[node name="MinigamesContainer" type="Node2D" parent="."]
+
+[node name="FreeRoamUI" parent="." instance=ExtResource("7_freeroam")]

@@ -1,0 +1,136 @@
+[gd_scene format=3 uid="uid://djjcc8ne5d6v4"]
+
+[ext_resource type="Script" uid="uid://crj65g077hun" path="res://scripts/NPCClient.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://bbakvgueqc3x8" path="res://Resources/Personaje/Animations/Idle_Base/Idle_Down-Sheet.png" id="2"]
+[ext_resource type="Script" uid="uid://4y7jcpl13qoo" path="res://scripts/DoorTrigger.gd" id="3"]
+[ext_resource type="Script" path="res://scripts/DecoracionLoader.gd" id="deco_loader"]
+[ext_resource type="PackedScene" path="res://scenes/UI/FreeRoamUI.tscn" id="free_ui"]
+[ext_resource type="Script" path="res://scripts/QuestTrigger.gd" id="quest"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e4mdy"]
+atlas = ExtResource("2")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cp46y"]
+atlas = ExtResource("2")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0q201"]
+atlas = ExtResource("2")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l10yj"]
+atlas = ExtResource("2")
+region = Rect2(192, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_4ps4d"]
+animations = [{
+"frames": [{
+"duration": 3.71,
+"texture": SubResource("AtlasTexture_e4mdy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cp46y")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0q201")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_l10yj")
+}],
+"loop": true,
+"name": &"Idle",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_npc"]
+size = Vector2(72, 92)
+
+[sub_resource type="TileSet" id="TileSet_business"]
+tile_size = Vector2i(48, 48)
+physics_layer_0/collision_layer = 1
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_door"]
+size = Vector2(48, 48)
+
+[node name="Panaderia" type="Node2D" unique_id=298381506]
+
+[node name="NPCClient" type="Node2D" parent="." unique_id=17421524]
+script = ExtResource("1")
+npc_id = "don_emilio"
+npc_name = "Don Emilio"
+business_name = "Panadería El Horno"
+employees = ["Antonio", "Mercedes"]
+pack_name = "Cocina"
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="NPCClient" unique_id=1455767212]
+position = Vector2(154.54544, 203.03029)
+sprite_frames = SubResource("SpriteFrames_4ps4d")
+animation = &"Idle"
+
+[node name="Area2D" type="Area2D" parent="NPCClient" unique_id=65963336]
+collision_mask = 3
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="NPCClient/Area2D" unique_id=786480117]
+position = Vector2(151.51514, 203.03029)
+shape = SubResource("RectangleShape2D_npc")
+
+[node name="InteractLabel" type="Label" parent="NPCClient" unique_id=1940836394]
+visible = false
+offset_top = -48.0
+offset_bottom = -48.0
+text = "Pulsa [Espacio]"
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="NPCClient" unique_id=778469302]
+
+[node name="Decoracion" type="Node2D" parent="." unique_id=670831396 script = ExtResource("deco_loader")]
+
+[node name="Mobiliario" type="Node2D" parent="Decoracion" unique_id=935234200]
+
+[node name="Objetos" type="Node2D" parent="Decoracion" unique_id=87989546]
+[node name="Pared" type="Node2D" parent="Decoracion"]
+
+[node name="TimeMapLayer" type="Node2D" parent="." unique_id=1259711218]
+
+[node name="Suelo" type="TileMapLayer" parent="TimeMapLayer" unique_id=677499764]
+tile_set = SubResource("TileSet_business")
+
+[node name="Paredes" type="TileMapLayer" parent="TimeMapLayer" unique_id=1160688685]
+z_index = 1
+tile_set = SubResource("TileSet_business")
+
+[node name="PlayerSpawn" type="Marker2D" parent="." unique_id=1986714136]
+position = Vector2(144, 480)
+
+[node name="PuertaSalida" type="Area2D" parent="." unique_id=598095948]
+script = ExtResource("3")
+target_scene = "res://scenes/Main.tscn"
+spawn_point = "PlayerSpawnExit"
+prompt_text = "Salir de la panadería"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PuertaSalida" unique_id=1803361795]
+position = Vector2(144, 528)
+shape = SubResource("RectangleShape2D_door")
+
+[node name="FreeRoamUI" parent="." instance=ExtResource("free_ui")]
+
+[node name="QuestTrigger_Entrada" type="Area2D" parent="."]
+script = ExtResource("quest")
+quest_id = "semana_1"
+stage_id = "enter_panaderia"
+trigger_mode = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="QuestTrigger_Entrada"]
+position = Vector2(144, 440)
+shape = SubResource("RectangleShape2D_door")
+
+[node name="QuestTrigger_Recibo" type="Area2D" parent="."]
+script = ExtResource("quest")
+quest_id = "semana_1"
+stage_id = "inspect_receipt"
+trigger_mode = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="QuestTrigger_Recibo"]
+position = Vector2(400, 240)
+shape = SubResource("RectangleShape2D_door")
+

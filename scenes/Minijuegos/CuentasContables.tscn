@@ -1,0 +1,437 @@
+[gd_scene format=3 uid="uid://c6t5k2k3bipje"]
+
+[ext_resource type="Texture2D" uid="uid://43hphj2m2cc7" path="res://Resources/Minigames/CuentasContables/Copilot_20260517_142419.png" id="1_p6ln0"]
+[ext_resource type="Script" uid="uid://cwjsbdby0duuj" path="res://scripts/CuentasContables.gd" id="1_script"]
+
+[node name="CuentasContables" type="Control" unique_id=934899898]
+z_index = 1
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_script")
+
+[node name="MainPanel" type="Panel" parent="." unique_id=622331174]
+z_index = 2
+layout_mode = 0
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 0
+offset_bottom = 0
+
+[node name="TextureRect" type="TextureRect" parent="MainPanel" unique_id=591986076]
+layout_mode = 0
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("1_p6ln0")
+expand_mode = 1
+
+[node name="BotonValidar" type="TextureButton" parent="MainPanel" unique_id=1689883273]
+layout_mode = 0
+offset_left = 22.0
+offset_top = 232.0
+offset_right = 80.0
+offset_bottom = 264.0
+
+[node name="Lbl_Valor" type="Label" parent="MainPanel/BotonValidar" unique_id=129981632]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Validar"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BotonSiguiente" type="TextureButton" parent="MainPanel" unique_id=344924723]
+layout_mode = 0
+offset_left = 424.0
+offset_top = 256.0
+offset_right = 480.0
+offset_bottom = 272.0
+
+[node name="Lbl_SiguienteTexto" type="Label" parent="MainPanel/BotonSiguiente" unique_id=860307403]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Siguiente →"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Cuenta217" type="TextureButton" parent="MainPanel" unique_id=665609910]
+custom_minimum_size = Vector2(20, 20)
+layout_mode = 0
+offset_left = 88.0
+offset_top = 152.0
+offset_right = 160.0
+offset_bottom = 176.0
+
+[node name="Lbl_Valor" type="Label" parent="MainPanel/Cuenta217" unique_id=1789145579]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "217"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Cuenta100" type="TextureButton" parent="MainPanel" unique_id=1916436673]
+custom_minimum_size = Vector2(20, 20)
+layout_mode = 0
+offset_left = 424.0
+offset_top = 136.0
+offset_right = 464.0
+offset_bottom = 184.0
+
+[node name="Lbl_Valor" type="Label" parent="MainPanel/Cuenta100" unique_id=1860807070]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "100"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Cuenta218" type="TextureButton" parent="MainPanel" unique_id=488795790]
+custom_minimum_size = Vector2(20, 20)
+layout_mode = 0
+offset_left = 192.0
+offset_top = 160.0
+offset_right = 216.0
+offset_bottom = 176.0
+
+[node name="Lbl_Valor" type="Label" parent="MainPanel/Cuenta218" unique_id=833272812]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "218"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Cuenta300" type="TextureButton" parent="MainPanel" unique_id=1801451196]
+custom_minimum_size = Vector2(20, 20)
+layout_mode = 0
+offset_left = 352.0
+offset_top = 120.0
+offset_right = 376.0
+offset_bottom = 144.0
+
+[node name="Lbl_Valor" type="Label" parent="MainPanel/Cuenta300" unique_id=2087393042]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "300"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Cuenta400" type="TextureButton" parent="MainPanel" unique_id=1718591219]
+custom_minimum_size = Vector2(20, 20)
+layout_mode = 0
+offset_left = 272.0
+offset_top = 160.0
+offset_right = 296.0
+offset_bottom = 176.0
+
+[node name="Lbl_Valor" type="Label" parent="MainPanel/Cuenta400" unique_id=695233702]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "400"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Cuenta430" type="TextureButton" parent="MainPanel" unique_id=973438556]
+custom_minimum_size = Vector2(20, 20)
+layout_mode = 0
+offset_left = 272.0
+offset_top = 128.0
+offset_right = 296.0
+offset_bottom = 144.0
+
+[node name="Lbl_Valor" type="Label" parent="MainPanel/Cuenta430" unique_id=722377587]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "430"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Cuenta410" type="TextureButton" parent="MainPanel" unique_id=687178494]
+custom_minimum_size = Vector2(20, 20)
+layout_mode = 0
+offset_left = 352.0
+offset_top = 160.0
+offset_right = 368.0
+offset_bottom = 176.0
+
+[node name="Lbl_Valor" type="Label" parent="MainPanel/Cuenta410" unique_id=1682187685]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "410"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Cuenta520" type="TextureButton" parent="MainPanel" unique_id=202075964]
+custom_minimum_size = Vector2(20, 20)
+layout_mode = 0
+offset_left = 88.0
+offset_top = 192.0
+offset_right = 112.0
+offset_bottom = 208.0
+
+[node name="Lbl_Valor" type="Label" parent="MainPanel/Cuenta520" unique_id=879099033]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "520"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Cuenta551" type="TextureButton" parent="MainPanel" unique_id=191349364]
+custom_minimum_size = Vector2(20, 20)
+layout_mode = 0
+offset_left = 424.0
+offset_top = 200.0
+offset_right = 464.0
+offset_bottom = 240.0
+
+[node name="Lbl_Valor" type="Label" parent="MainPanel/Cuenta551" unique_id=1471432798]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "551"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Cuenta570" type="TextureButton" parent="MainPanel" unique_id=1600390999]
+custom_minimum_size = Vector2(20, 20)
+layout_mode = 0
+offset_left = 192.0
+offset_top = 128.0
+offset_right = 208.0
+offset_bottom = 144.0
+
+[node name="Lbl_Valor" type="Label" parent="MainPanel/Cuenta570" unique_id=678735487]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "570"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Cuenta572" type="TextureButton" parent="MainPanel" unique_id=451339338]
+custom_minimum_size = Vector2(20, 20)
+layout_mode = 0
+offset_left = 80.0
+offset_top = 120.0
+offset_right = 160.0
+offset_bottom = 144.0
+
+[node name="Lbl_Valor" type="Label" parent="MainPanel/Cuenta572" unique_id=1244647490]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "572"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Cuenta600" type="TextureButton" parent="MainPanel" unique_id=455675906]
+custom_minimum_size = Vector2(20, 20)
+layout_mode = 0
+offset_left = 352.0
+offset_top = 184.0
+offset_right = 368.0
+offset_bottom = 208.0
+
+[node name="Lbl_Valor" type="Label" parent="MainPanel/Cuenta600" unique_id=542501319]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "600"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Cuenta621" type="TextureButton" parent="MainPanel" unique_id=826281032]
+custom_minimum_size = Vector2(20, 20)
+layout_mode = 0
+offset_left = 272.0
+offset_top = 216.0
+offset_right = 288.0
+offset_bottom = 240.0
+
+[node name="Lbl_Valor" type="Label" parent="MainPanel/Cuenta621" unique_id=729387639]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "621"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Cuenta623" type="TextureButton" parent="MainPanel" unique_id=837063371]
+custom_minimum_size = Vector2(20, 20)
+layout_mode = 0
+offset_left = 111.0
+offset_top = 283.0
+offset_right = 206.0
+offset_bottom = 322.0
+
+[node name="Lbl_Valor" type="Label" parent="MainPanel/Cuenta623" unique_id=72260663]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "623"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Cuenta629" type="TextureButton" parent="MainPanel" unique_id=797393364]
+custom_minimum_size = Vector2(20, 20)
+layout_mode = 0
+offset_left = 192.0
+offset_top = 216.0
+offset_right = 208.0
+offset_bottom = 240.0
+
+[node name="Lbl_Valor" type="Label" parent="MainPanel/Cuenta629" unique_id=1758143538]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "629"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Cuenta640" type="TextureButton" parent="MainPanel" unique_id=472889516]
+custom_minimum_size = Vector2(20, 20)
+layout_mode = 0
+offset_left = 352.0
+offset_top = 224.0
+offset_right = 368.0
+offset_bottom = 240.0
+
+[node name="Lbl_Valor" type="Label" parent="MainPanel/Cuenta640" unique_id=1751166253]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "640"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Cuenta700" type="TextureButton" parent="MainPanel" unique_id=1278695422]
+custom_minimum_size = Vector2(20, 20)
+layout_mode = 0
+offset_left = 192.0
+offset_top = 192.0
+offset_right = 216.0
+offset_bottom = 208.0
+
+[node name="Lbl_Valor" type="Label" parent="MainPanel/Cuenta700" unique_id=779506107]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "700"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Cuenta705" type="TextureButton" parent="MainPanel" unique_id=1258563875]
+custom_minimum_size = Vector2(20, 20)
+layout_mode = 0
+offset_left = 272.0
+offset_top = 184.0
+offset_right = 296.0
+offset_bottom = 208.0
+
+[node name="Lbl_Valor" type="Label" parent="MainPanel/Cuenta705" unique_id=808371223]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "705"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="PiezasContainer" type="VBoxContainer" parent="MainPanel" unique_id=1534782103]
+z_index = 1
+custom_minimum_size = Vector2(3, 3)
+layout_mode = 0
+offset_left = 5.0
+offset_top = 1.0
+offset_right = 480.0
+offset_bottom = 104.0
+
+[node name="FeedbackLabel" type="Label" parent="MainPanel"]
+visible = false
+layout_mode = 0
+offset_left = 8
+offset_top = 350
+offset_right = 200
+offset_bottom = 370
+text = ""
+
+[node name="RemainingLabel" type="Label" parent="MainPanel"]
+visible = false
+layout_mode = 0
+offset_left = 8
+offset_top = 330
+offset_right = 200
+offset_bottom = 350
+text = "Restantes: 0"

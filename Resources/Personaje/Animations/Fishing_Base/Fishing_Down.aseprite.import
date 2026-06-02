@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.noop"
+type="PackedDataContainer"
+uid="uid://d0ae5s1r8am8g"
+path="res://.godot/imported/Fishing_Down.aseprite-07c91093668755e226bad3b54ae999ed.res"
+
+[deps]
+
+source_file="res://Resources/Personaje/Animations/Fishing_Base/Fishing_Down.aseprite"
+dest_files=["res://.godot/imported/Fishing_Down.aseprite-07c91093668755e226bad3b54ae999ed.res"]
+
+[params]
+

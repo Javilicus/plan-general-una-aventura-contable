@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.noop"
+type="PackedDataContainer"
+uid="uid://co64jq3a88vbd"
+path="res://.godot/imported/Fishing_Side.aseprite-1b95da4a56e6fdd8cfffbf7391b4927c.res"
+
+[deps]
+
+source_file="res://Resources/Personaje/Animations/Fishing_Base/Fishing_Side.aseprite"
+dest_files=["res://.godot/imported/Fishing_Side.aseprite-1b95da4a56e6fdd8cfffbf7391b4927c.res"]
+
+[params]
+

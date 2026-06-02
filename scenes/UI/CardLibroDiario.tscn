@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://cwkvnf0ea28v5"]
+
+[node name="CardLibroDiario" type="Panel"]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 0
+offset_right = 200
+offset_bottom = 80
+
+[node name="Row" type="HBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 8
+offset_right = -8
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Left" type="VBoxContainer" parent="Row"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="IdLabel" type="Label" parent="Row/Left"]
+layout_mode = 2
+bbcode_enabled = true
+theme_override_font_sizes/font_size = 14
+
+[node name="InfoLabel" type="Label" parent="Row/Left"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 11
+
+[node name="CtaLabel" type="Label" parent="Row/Left"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 11
+
+[node name="MjLine" type="Label" parent="Row/Left"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 10
+
+[node name="NomLabel" type="Label" parent="Row/Left"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 10
+
+[node name="PipLabel" type="Label" parent="Row/Left"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 10

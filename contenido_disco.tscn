@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://cqfasa5oiynyf"]
+
+[sub_resource type="GDScript" id="GDScript_ve0sd"]
+script/source = "extends Node
+
+func _ready():
+    # File debug - ejecutar con Play Scene (F6)
+    var path := \"res://scenes/minigames/RecepcionFactura.tscn\"
+    if FileAccess.file_exists(path):
+        var f := FileAccess.open(path, FileAccess.READ)
+        print(\"[FileDebug] leyendo:\", path)
+        for i in range(120):
+            if f.eof_reached():
+                break
+            var line := f.get_line()
+            print(\"[FileDebug] %s\" % line)
+        f.close()
+    else:
+        print(\"[FileDebug] NO existe el archivo:\", path)
+"
+
+[node name="ContenidoDisco" type="Node2D" unique_id=1133681139]
+script = SubResource("GDScript_ve0sd")

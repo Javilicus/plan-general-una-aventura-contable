@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.noop"
+type="PackedDataContainer"
+uid="uid://dwkcscj17rlpk"
+path="res://.godot/imported/Hit_Down.aseprite-1253b33fc8b91e4f1f5e83861bd1012e.res"
+
+[deps]
+
+source_file="res://Resources/Personaje/Animations/Hit_Base/Hit_Down.aseprite"
+dest_files=["res://.godot/imported/Hit_Down.aseprite-1253b33fc8b91e4f1f5e83861bd1012e.res"]
+
+[params]
+

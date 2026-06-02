@@ -1,0 +1,490 @@
+[gd_scene format=3 uid="uid://bm0kai4d3d1lo"]
+
+[ext_resource type="Script" uid="uid://cyrlxyq0nh5kf" path="res://scenes/main.gd" id="1_4kpch"]
+[ext_resource type="PackedScene" path="res://scenes/UI/FreeRoamUI.tscn" id="12_freeroam"]
+[ext_resource type="Script" uid="uid://4y7jcpl13qoo" path="res://scripts/DoorTrigger.gd" id="13_door"]
+[ext_resource type="Script" uid="uid://deja7ytue333" path="res://scripts/DecoracionLoader.gd" id="deco_loader"]
+[ext_resource type="Script" uid="uid://dpflnwiwkqq4m" path="res://scripts/PhysicalVisitTrigger.gd" id="phys_vt"]
+
+[sub_resource type="RectangleShape2D" id="1"]
+size = Vector2(272, 125.5)
+
+[sub_resource type="RectangleShape2D" id="2"]
+size = Vector2(230.5, 96)
+
+[node name="Main" type="Node2D" unique_id=1889263287]
+script = ExtResource("1_4kpch")
+
+[node name="PlayerSpawn" type="Marker2D" parent="." unique_id=1457065091]
+position = Vector2(384, 528)
+
+[node name="PlayerSpawnExit" type="Marker2D" parent="." unique_id=210716820]
+position = Vector2(400, 560)
+
+[node name="PuertaOficina" type="Area2D" parent="." unique_id=457976530]
+position = Vector2(-811, 136)
+script = ExtResource("13_door")
+target_scene = "res://scenes/Oficina.tscn"
+prompt_text = "Entrar a la oficina"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PuertaOficina" unique_id=983409760]
+position = Vector2(661, -41.75)
+shape = SubResource("1")
+
+[node name="InteractLabel" type="Label" parent="PuertaOficina" unique_id=131130495]
+offset_left = 561.0
+offset_top = -1.0
+offset_right = 761.0
+offset_bottom = 19.0
+horizontal_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="PuertaPanaderia" type="Area2D" parent="." unique_id=131059126]
+position = Vector2(-1209, 128)
+script = ExtResource("13_door")
+target_scene = "res://scenes/NPCs/Panaderia.tscn"
+prompt_text = "Entrar a la panadería"
+npc_id = "don_emilio"
+required_week = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PuertaPanaderia" unique_id=642682573]
+position = Vector2(1058, 122)
+shape = SubResource("1")
+
+[node name="InteractLabel" type="Label" parent="PuertaPanaderia" unique_id=81359178]
+offset_left = 961.0
+offset_top = 160.0
+offset_right = 1161.0
+offset_bottom = 180.0
+horizontal_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="PuertaCafeteria" type="Area2D" parent="." unique_id=2013409158]
+script = ExtResource("13_door")
+target_scene = "res://scenes/NPCs/Cafeteria.tscn"
+prompt_text = "Entrar a la cafetería"
+npc_id = "rosa"
+required_week = 3
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PuertaCafeteria" unique_id=1600359920]
+position = Vector2(619, 515)
+shape = SubResource("1")
+
+[node name="InteractLabel" type="Label" parent="PuertaCafeteria" unique_id=439647096]
+offset_left = 532.0
+offset_top = 561.0
+offset_right = 702.0
+offset_bottom = 576.0
+horizontal_alignment = 1
+
+[node name="PuertaPasteleria" type="Area2D" parent="." unique_id=212072470]
+script = ExtResource("13_door")
+target_scene = "res://scenes/NPCs/Pasteleria.tscn"
+prompt_text = "Entrar a la pastelería"
+npc_id = "sara"
+required_week = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PuertaPasteleria" unique_id=1539363532]
+position = Vector2(727, 128)
+shape = SubResource("1")
+
+[node name="InteractLabel" type="Label" parent="PuertaPasteleria" unique_id=357429720]
+offset_left = 636.0
+offset_top = 170.0
+offset_right = 836.0
+offset_bottom = 190.0
+horizontal_alignment = 1
+
+[node name="PuertaFerreteria" type="Area2D" parent="." unique_id=342495709]
+script = ExtResource("13_door")
+target_scene = "res://scenes/NPCs/Ferreteria.tscn"
+prompt_text = "Entrar a la ferretería"
+npc_id = "carlos"
+required_week = 5
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PuertaFerreteria" unique_id=182430688]
+position = Vector2(182, 685)
+shape = SubResource("1")
+
+[node name="InteractLabel" type="Label" parent="PuertaFerreteria" unique_id=229621925]
+offset_left = 93.0
+offset_top = 709.0
+offset_right = 293.0
+offset_bottom = 729.0
+horizontal_alignment = 1
+
+[node name="PuertaGimnasio" type="Area2D" parent="." unique_id=1715367086]
+script = ExtResource("13_door")
+target_scene = "res://scenes/NPCs/Gimnasio.tscn"
+prompt_text = "Entrar al gimnasio"
+npc_id = "sandra"
+required_week = 6
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PuertaGimnasio" unique_id=1074178219]
+position = Vector2(177, 401)
+shape = SubResource("1")
+
+[node name="InteractLabel" type="Label" parent="PuertaGimnasio" unique_id=876996251]
+offset_left = 81.0
+offset_top = 425.0
+offset_right = 281.0
+offset_bottom = 445.0
+horizontal_alignment = 1
+
+[node name="PuertaGranja" type="Area2D" parent="." unique_id=1004493483]
+script = ExtResource("13_door")
+target_scene = "res://scenes/NPCs/Granja.tscn"
+prompt_text = "Entrar a la granja"
+npc_id = "roberto"
+required_week = 7
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PuertaGranja" unique_id=1915075225]
+position = Vector2(-136, 508)
+shape = SubResource("1")
+
+[node name="InteractLabel" type="Label" parent="PuertaGranja" unique_id=168838849]
+offset_left = -218.0
+offset_top = 535.0
+offset_right = -18.0
+offset_bottom = 555.0
+horizontal_alignment = 1
+
+[node name="PuertaTiendaMusica" type="Area2D" parent="." unique_id=772295042]
+script = ExtResource("13_door")
+target_scene = "res://scenes/NPCs/TiendaMusica.tscn"
+prompt_text = "Entrar a la tienda de música"
+npc_id = "julia"
+required_week = 8
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PuertaTiendaMusica" unique_id=1989012445]
+position = Vector2(160, 86)
+shape = SubResource("1")
+
+[node name="InteractLabel" type="Label" parent="PuertaTiendaMusica" unique_id=2064297054]
+offset_left = 54.0
+offset_top = 104.0
+offset_right = 254.0
+offset_bottom = 124.0
+horizontal_alignment = 1
+
+[node name="PuertaBazar" type="Area2D" parent="." unique_id=448321965]
+script = ExtResource("13_door")
+target_scene = "res://scenes/NPCs/Bazar.tscn"
+prompt_text = "Entrar al bazar"
+npc_id = "sra_chen"
+required_week = 10
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PuertaBazar" unique_id=1656790481]
+position = Vector2(-147, 772)
+shape = SubResource("1")
+
+[node name="InteractLabel" type="Label" parent="PuertaBazar" unique_id=1570143897]
+offset_left = -232.0
+offset_top = 671.0
+offset_right = -32.0
+offset_bottom = 691.0
+horizontal_alignment = 1
+
+[node name="PuertaHuerta" type="Area2D" parent="." unique_id=1845544328]
+script = ExtResource("13_door")
+target_scene = "res://scenes/NPCs/Huerta.tscn"
+prompt_text = "Entrar a la huerta"
+npc_id = "hector_laura"
+required_week = 11
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PuertaHuerta" unique_id=195037708]
+position = Vector2(-129, 646)
+shape = SubResource("1")
+
+[node name="InteractLabel" type="Label" parent="PuertaHuerta" unique_id=252881547]
+offset_left = -239.0
+offset_top = 788.0
+offset_right = -39.0
+offset_bottom = 808.0
+horizontal_alignment = 1
+
+[node name="PuertaTienda" type="Area2D" parent="." unique_id=1845544329]
+script = ExtResource("13_door")
+target_scene = "res://scenes/Tienda.tscn"
+prompt_text = "Entrar a la tienda"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PuertaTienda" unique_id=195037709]
+position = Vector2(166, 540)
+shape = SubResource("1")
+
+[node name="InteractLabel" type="Label" parent="PuertaTienda" unique_id=252881548]
+offset_left = 76.0
+offset_top = 561.0
+offset_right = 276.0
+offset_bottom = 581.0
+horizontal_alignment = 1
+
+[node name="PuertaMuseo" type="Area2D" parent="." unique_id=701129453]
+script = ExtResource("13_door")
+target_scene = "res://scenes/NPCs/Museo.tscn"
+prompt_text = "Entrar al museo"
+npc_id = "antonio"
+required_week = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PuertaMuseo" unique_id=1368300074]
+position = Vector2(-125, -184)
+shape = SubResource("1")
+
+[node name="InteractLabel" type="Label" parent="PuertaMuseo" unique_id=1093806217]
+offset_left = -207.0
+offset_top = -149.0
+offset_right = -7.0
+offset_bottom = -129.0
+horizontal_alignment = 1
+
+[node name="PuertaRestauranteJapones" type="Area2D" parent="." unique_id=1335041888]
+script = ExtResource("13_door")
+target_scene = "res://scenes/NPCs/RestauranteJapones.tscn"
+prompt_text = "Entrar al restaurante"
+npc_id = "laura"
+required_week = 9
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PuertaRestauranteJapones" unique_id=785929041]
+position = Vector2(177, 244)
+shape = SubResource("1")
+
+[node name="InteractLabel" type="Label" parent="PuertaRestauranteJapones" unique_id=1180054811]
+offset_left = 78.0
+offset_top = 267.0
+offset_right = 278.0
+offset_bottom = 287.0
+horizontal_alignment = 1
+
+[node name="Decoracion" type="Node2D" parent="." unique_id=1480616040]
+script = ExtResource("deco_loader")
+
+[node name="Mobiliario" type="Node2D" parent="Decoracion" unique_id=2001030907]
+
+[node name="Objetos" type="Node2D" parent="Decoracion" unique_id=1042146688]
+
+[node name="Pared" type="Node2D" parent="Decoracion" unique_id=720670485]
+
+[node name="Suelo" type="Node2D" parent="Decoracion" unique_id=427243330]
+
+[node name="MinigamesContainer" type="Node2D" parent="." unique_id=553196879]
+
+[node name="W1_Panaderia" type="Area2D" parent="." unique_id=577141759]
+script = ExtResource("phys_vt")
+npc_id = "don_emilio"
+prompt_text = "Hablar con Don Emilio"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="W1_Panaderia" unique_id=289664844]
+position = Vector2(852, 517)
+shape = SubResource("2")
+
+[node name="InteractLabel" type="Label" parent="W1_Panaderia" unique_id=1581892854]
+offset_left = 757.0
+offset_top = 530.0
+offset_right = 957.0
+offset_bottom = 550.0
+horizontal_alignment = 1
+
+[node name="W2_Panaderia" type="Area2D" parent="." unique_id=1633919220]
+position = Vector2(-1413, 259)
+script = ExtResource("phys_vt")
+npc_id = "don_emilio"
+visit_week = 2
+prompt_text = "Hablar con Don Emilio"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="W2_Panaderia" unique_id=696642084]
+position = Vector2(996, -17)
+shape = SubResource("2")
+
+[node name="InteractLabel" type="Label" parent="W2_Panaderia" unique_id=885069525]
+offset_left = 896.0
+offset_top = 5.0
+offset_right = 1096.0
+offset_bottom = 25.0
+horizontal_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="W3_Cafeteria" type="Area2D" parent="." unique_id=350149803]
+script = ExtResource("phys_vt")
+npc_id = "rosa"
+visit_week = 3
+visit_day = 3
+prompt_text = "Hablar con Rosa"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="W3_Cafeteria" unique_id=1190037800]
+position = Vector2(-133.25, 377)
+shape = SubResource("2")
+
+[node name="InteractLabel" type="Label" parent="W3_Cafeteria" unique_id=984297458]
+offset_left = -232.0
+offset_top = 397.0
+offset_right = -32.0
+offset_bottom = 417.0
+horizontal_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="W4_Pasteleria" type="Area2D" parent="." unique_id=668349712]
+script = ExtResource("phys_vt")
+npc_id = "sara"
+visit_week = 4
+visit_day = 1
+prompt_text = "Hablar con Sara"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="W4_Pasteleria" unique_id=283593005]
+position = Vector2(921, 116)
+shape = SubResource("2")
+
+[node name="InteractLabel" type="Label" parent="W4_Pasteleria" unique_id=1505116417]
+offset_left = 835.0
+offset_top = 144.0
+offset_right = 1035.0
+offset_bottom = 164.0
+horizontal_alignment = 1
+
+[node name="W5_Ferreteria" type="Area2D" parent="." unique_id=1311628494]
+script = ExtResource("phys_vt")
+npc_id = "carlos"
+visit_week = 5
+visit_day = 1
+prompt_text = "Hablar con Carlos"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="W5_Ferreteria" unique_id=1424387484]
+position = Vector2(478, 665)
+shape = SubResource("2")
+
+[node name="InteractLabel" type="Label" parent="W5_Ferreteria" unique_id=2083178433]
+offset_left = 390.0
+offset_top = 686.0
+offset_right = 590.0
+offset_bottom = 706.0
+horizontal_alignment = 1
+
+[node name="W6_Gimnasio" type="Area2D" parent="." unique_id=756371754]
+script = ExtResource("phys_vt")
+npc_id = "sandra"
+visit_week = 6
+visit_day = 3
+prompt_text = "Hablar con Sandra"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="W6_Gimnasio" unique_id=436396602]
+position = Vector2(448, 379)
+shape = SubResource("2")
+
+[node name="InteractLabel" type="Label" parent="W6_Gimnasio" unique_id=853821720]
+offset_left = 347.0
+offset_top = 405.0
+offset_right = 547.0
+offset_bottom = 425.0
+horizontal_alignment = 1
+
+[node name="W7_Granja" type="Area2D" parent="." unique_id=1734724120]
+script = ExtResource("phys_vt")
+npc_id = "roberto"
+visit_week = 7
+visit_day = 3
+prompt_text = "Hablar con Roberto"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="W7_Granja" unique_id=839453267]
+position = Vector2(-415, 505)
+shape = SubResource("2")
+
+[node name="InteractLabel" type="Label" parent="W7_Granja" unique_id=2107521103]
+offset_left = -513.0
+offset_top = 524.0
+offset_right = -313.0
+offset_bottom = 544.0
+horizontal_alignment = 1
+
+[node name="W8_TiendaMusica" type="Area2D" parent="." unique_id=810682667]
+script = ExtResource("phys_vt")
+npc_id = "julia"
+visit_week = 8
+visit_day = 1
+prompt_text = "Hablar con Julia"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="W8_TiendaMusica" unique_id=189074919]
+position = Vector2(426, 74)
+shape = SubResource("2")
+
+[node name="InteractLabel" type="Label" parent="W8_TiendaMusica" unique_id=486946913]
+offset_left = 330.0
+offset_top = 103.0
+offset_right = 530.0
+offset_bottom = 123.0
+horizontal_alignment = 1
+
+[node name="W9_Restaurante" type="Area2D" parent="." unique_id=1984283341]
+script = ExtResource("phys_vt")
+npc_id = "laura"
+visit_week = 9
+visit_day = 3
+prompt_text = "Hablar con Laura"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="W9_Restaurante" unique_id=22366904]
+position = Vector2(437, 234)
+shape = SubResource("2")
+
+[node name="InteractLabel" type="Label" parent="W9_Restaurante" unique_id=174564563]
+offset_left = 332.0
+offset_top = 253.0
+offset_right = 532.0
+offset_bottom = 273.0
+horizontal_alignment = 1
+
+[node name="W10_Bazar" type="Area2D" parent="." unique_id=53974052]
+script = ExtResource("phys_vt")
+npc_id = "sra_chen"
+visit_week = 10
+visit_day = 3
+prompt_text = "Hablar con Sra. Chen"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="W10_Bazar" unique_id=1583866622]
+position = Vector2(-417, 777)
+shape = SubResource("2")
+
+[node name="InteractLabel" type="Label" parent="W10_Bazar" unique_id=1805198618]
+offset_left = -520.0
+offset_top = 797.0
+offset_right = -320.0
+offset_bottom = 817.0
+horizontal_alignment = 1
+
+[node name="W11_Huerta" type="Area2D" parent="." unique_id=519594425]
+script = ExtResource("phys_vt")
+npc_id = "hector_laura"
+visit_week = 11
+visit_day = 4
+prompt_text = "Hablar con Héctor y Laura"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="W11_Huerta" unique_id=62344661]
+position = Vector2(-411, 626)
+shape = SubResource("2")
+
+[node name="InteractLabel" type="Label" parent="W11_Huerta" unique_id=162448215]
+offset_left = -499.0
+offset_top = 646.0
+offset_right = -299.0
+offset_bottom = 666.0
+horizontal_alignment = 1
+
+[node name="W12_Cafeteria" type="Area2D" parent="." unique_id=1042449283]
+position = Vector2(-157, 3)
+script = ExtResource("phys_vt")
+npc_id = "sara"
+visit_week = 12
+visit_day = 2
+prompt_text = "Hablar con Sara"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="W12_Cafeteria" unique_id=810937616]
+position = Vector2(-227, 377)
+shape = SubResource("2")
+
+[node name="InteractLabel" type="Label" parent="W12_Cafeteria" unique_id=371138435]
+offset_left = -313.0
+offset_top = 403.0
+offset_right = -113.0
+offset_bottom = 423.0
+horizontal_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="FreeRoamUI" parent="." unique_id=1637179682 instance=ExtResource("12_freeroam")]
+visible = false

@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://dsysfsvl8rf6b"]
+
+[ext_resource type="Script" uid="uid://dibvqotpfa47l" path="res://scripts/ReorderButton.gd" id="1"]
+
+[node name="FichaNomina" type="TextureButton"]
+custom_minimum_size = Vector2(200, 22)
+layout_mode = 0
+offset_right = 200
+offset_bottom = 22
+size_flags_horizontal = 3
+script = ExtResource("1")
+
+[node name="Lbl_Valor" type="Label" parent="."]
+mouse_filter = 2
+layout_mode = 1
+anchors_preset = 15
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 0.6
+anchor_bottom = 1.0
+horizontal_alignment = 0
+vertical_alignment = 1
+theme_override_font_sizes/font_size = 10
+
+[node name="Lbl_Importe" type="Label" parent="."]
+mouse_filter = 2
+layout_mode = 1
+anchors_preset = 0
+anchor_left = 0.6
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+horizontal_alignment = 2
+vertical_alignment = 1
+theme_override_font_sizes/font_size = 10

@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.noop"
+type="PackedDataContainer"
+uid="uid://3xo8hot810sf"
+path="res://.godot/imported/Run_Up.aseprite-1bc442d8cc4dbf4f079ea0ce9f74cb0a.res"
+
+[deps]
+
+source_file="res://Resources/Personaje/Animations/Run_Base/Run_Up.aseprite"
+dest_files=["res://.godot/imported/Run_Up.aseprite-1bc442d8cc4dbf4f079ea0ce9f74cb0a.res"]
+
+[params]
+
